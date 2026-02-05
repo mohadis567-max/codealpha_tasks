@@ -1,0 +1,1001 @@
+customer_id,age,gender,marital_status,education_level,employment_status,monthly_income,employment_length_months,loan_amount,loan_term_months,interest_rate,loan_purpose,total_debt,num_open_accounts,num_credit_cards,credit_utilization_ratio,last_12_months_on_time_pct,num_30_plus_days_late,num_90_plus_days_late,avg_payment_delay_days,missed_payments_6m,missed_payments_12m,bureau_score,default_12m
+CUST_1,61,Male,Married,Bachelors,Employed,48839,66,17519,36,23.46,Education,7814.24,8,0,0.16,77.24,0,2,18,0,1,625,1
+CUST_2,36,Female,Single,PhD,Employed,64763,78,19002,36,15.31,Debt Consolidation,14895.49,3,3,0.23,99.67,1,0,20,0,3,577,1
+CUST_3,51,Female,Single,High School,Self-Employed,64845,54,9248,60,19.1,Home Improvement,52524.45,3,5,0.81,97.4,1,1,28,0,3,411,1
+CUST_4,38,Male,Divorced,High School,Employed,59195,183,16993,24,6.2,Other,20718.25,1,0,0.35,89.03,3,2,21,2,0,610,1
+CUST_5,52,Female,Widowed,High School,Self-Employed,70210,33,19142,12,10.21,Education,36509.2,6,3,0.52,81.5,4,2,8,1,4,731,1
+CUST_6,26,Female,Divorced,Masters,Unemployed,64861,170,18243,48,22.15,Car,57077.68,9,5,0.88,84.24,4,1,3,3,0,327,1
+CUST_7,61,Female,Single,PhD,Unemployed,47925,209,20083,12,15.36,Car,22524.75,10,5,0.47,88.01,2,1,25,1,1,748,1
+CUST_8,57,Male,Divorced,Masters,Unemployed,50101,145,16829,36,7.04,Home Improvement,39579.79,5,5,0.79,84.17,5,2,27,0,0,670,1
+CUST_9,51,Male,Widowed,High School,Unemployed,40337,154,4198,48,12.33,Debt Consolidation,8470.77,6,0,0.21,81.43,5,1,28,1,3,505,1
+CUST_10,56,Female,Divorced,Bachelors,Employed,54675,30,17672,36,7.01,Education,30618.0,4,1,0.56,96.19,3,0,15,2,1,685,0
+CUST_11,29,Male,Divorced,Bachelors,Unemployed,64236,103,1695,36,14.54,Education,31475.64,9,4,0.49,88.45,5,1,2,2,3,686,1
+CUST_12,42,Male,Widowed,PhD,Unemployed,63835,186,14166,36,22.58,Business,18512.15,10,1,0.29,77.88,1,1,5,1,3,771,1
+CUST_13,45,Female,Married,Bachelors,Employed,67583,184,10777,60,7.37,Business,52714.74,6,4,0.78,78.15,4,0,10,2,5,477,1
+CUST_14,50,Female,Married,Masters,Self-Employed,82580,104,22077,36,12.55,Education,54502.8,5,5,0.66,95.12,1,0,4,0,3,363,1
+CUST_15,61,Male,Divorced,PhD,Unemployed,36331,136,13828,12,8.94,Debt Consolidation,29428.11,8,5,0.81,91.74,1,2,21,0,0,405,1
+CUST_16,30,Male,Single,Masters,Unemployed,52371,82,22407,24,10.86,Other,43467.93,2,2,0.83,89.83,3,0,29,0,1,468,1
+CUST_17,21,Female,Divorced,High School,Retired,56226,23,15089,36,18.73,Home Improvement,39358.2,9,4,0.7,79.91,2,1,0,2,0,608,1
+CUST_18,39,Male,Single,High School,Employed,44117,161,18085,36,18.01,Other,11029.25,4,1,0.25,87.73,1,0,30,2,1,607,0
+CUST_19,27,Female,Married,Bachelors,Unemployed,51318,23,25369,12,21.58,Debt Consolidation,12829.5,8,1,0.25,70.14,0,1,8,1,1,451,1
+CUST_20,59,Female,Divorced,High School,Retired,32075,42,10633,12,13.96,Education,11867.75,10,1,0.37,89.99,1,2,17,1,0,302,1
+CUST_21,37,Female,Divorced,High School,Unemployed,48492,35,27330,12,20.43,Other,26670.6,3,0,0.55,70.89,0,2,7,0,4,719,1
+CUST_22,55,Male,Single,Masters,Employed,73124,132,23550,12,15.54,Debt Consolidation,33637.04,3,1,0.46,88.31,5,0,27,1,4,397,1
+CUST_23,44,Male,Widowed,High School,Retired,58410,192,-662,24,13.33,Education,11682.0,7,1,0.2,70.53,5,0,16,2,2,557,1
+CUST_24,63,Female,Married,High School,Retired,51990,83,20685,24,8.18,Debt Consolidation,29634.3,2,0,0.57,77.36,3,0,29,2,3,387,1
+CUST_25,36,Female,Single,Bachelors,Unemployed,14727,209,1007,24,15.11,Home Improvement,6038.07,7,3,0.41,81.44,0,0,19,3,0,799,1
+CUST_26,36,Female,Widowed,Masters,Self-Employed,55593,117,15404,60,13.69,Car,7783.02,2,4,0.14,95.21,1,1,15,2,4,366,1
+CUST_27,27,Female,Single,High School,Employed,40848,67,13044,48,19.95,Other,8986.56,7,1,0.22,99.94,3,1,22,0,3,806,1
+CUST_28,28,Female,Married,Masters,Employed,19622,174,5440,36,8.75,Business,9418.56,6,2,0.48,90.53,0,2,16,3,1,690,1
+CUST_29,55,Female,Divorced,Masters,Self-Employed,23807,99,-3992,60,7.15,Home Improvement,19283.67,2,2,0.81,75.62,1,1,0,1,4,795,1
+CUST_30,21,Male,Widowed,High School,Unemployed,35391,83,21114,48,19.54,Home Improvement,6016.47,9,2,0.17,92.5,4,0,13,0,0,492,1
+CUST_31,49,Male,Single,Bachelors,Employed,54960,192,12383,12,14.37,Business,18686.4,7,2,0.34,96.48,3,0,4,0,6,494,1
+CUST_32,27,Female,Widowed,Bachelors,Unemployed,16035,92,18831,36,8.25,Debt Consolidation,3688.05,7,2,0.23,93.3,3,1,7,3,4,501,1
+CUST_33,64,Female,Married,Bachelors,Self-Employed,66479,107,4745,48,23.86,Business,31245.13,6,1,0.47,74.41,1,1,26,3,1,364,1
+CUST_34,29,Female,Married,Masters,Unemployed,73423,90,16915,24,11.2,Education,22026.9,2,3,0.3,89.36,5,1,0,1,2,750,1
+CUST_35,39,Female,Widowed,PhD,Self-Employed,45867,99,19643,24,14.98,Business,28896.21,2,5,0.63,79.2,3,0,2,0,0,325,1
+CUST_36,21,Female,Divorced,PhD,Retired,78522,188,26743,24,17.15,Debt Consolidation,62032.38,4,5,0.79,77.31,4,0,27,2,1,591,0
+CUST_37,65,Female,Divorced,Masters,Retired,44189,102,8061,48,22.99,Home Improvement,20768.83,6,4,0.47,87.52,4,2,29,1,3,332,1
+CUST_38,61,Female,Married,Masters,Retired,41167,111,1725,24,13.88,Other,29228.57,3,2,0.71,71.18,5,2,26,3,0,398,1
+CUST_39,27,Female,Widowed,Bachelors,Retired,94760,175,5912,60,14.97,Other,39799.2,1,0,0.42,70.62,5,1,15,1,6,363,1
+CUST_40,60,Male,Married,High School,Retired,38476,21,11682,12,24.97,Education,27317.96,1,0,0.71,70.2,4,1,7,1,2,385,1
+CUST_41,50,Male,Married,Masters,Self-Employed,58475,209,11573,48,5.32,Other,13449.25,7,1,0.23,87.82,5,1,27,3,0,656,1
+CUST_42,36,Male,Single,High School,Self-Employed,49708,151,10227,24,16.85,Car,21374.44,9,3,0.43,75.45,4,1,25,2,4,734,1
+CUST_43,60,Female,Widowed,Masters,Retired,39856,60,5338,12,17.99,Other,31087.68,8,2,0.78,80.75,4,0,27,3,5,633,0
+CUST_44,58,Female,Divorced,High School,Employed,25512,182,31119,12,7.36,Debt Consolidation,19644.24,2,5,0.77,84.3,1,1,10,1,5,828,1
+CUST_45,44,Male,Divorced,High School,Unemployed,48000,188,18724,24,8.13,Car,21120.0,10,4,0.44,89.89,1,0,18,1,4,774,0
+CUST_46,42,Female,Married,High School,Self-Employed,73726,75,3043,24,19.37,Car,17694.24,5,4,0.24,85.93,5,0,3,2,1,414,1
+CUST_47,30,Female,Widowed,High School,Retired,45442,149,21139,24,14.27,Debt Consolidation,11814.92,8,3,0.26,85.51,0,1,27,3,3,435,1
+CUST_48,21,Female,Married,PhD,Self-Employed,10000,151,3805,48,24.75,Business,6400.0,6,1,0.64,96.05,3,0,27,0,1,395,1
+CUST_49,37,Male,Widowed,Masters,Retired,60224,45,4054,36,17.07,Business,44565.76,7,5,0.74,78.29,2,2,27,1,2,686,1
+CUST_50,62,Male,Single,Bachelors,Employed,28423,134,14391,12,18.92,Education,18474.95,2,0,0.65,97.85,0,2,12,3,2,833,1
+CUST_51,29,Female,Married,PhD,Self-Employed,41940,19,22559,24,9.54,Education,14679.0,5,1,0.35,95.47,3,1,6,1,0,327,1
+CUST_52,55,Male,Divorced,Bachelors,Unemployed,19055,92,7372,12,22.57,Car,10861.35,1,1,0.57,70.56,3,2,23,1,4,808,1
+CUST_53,55,Female,Married,PhD,Retired,35463,48,7765,60,7.46,Home Improvement,12057.42,3,5,0.34,77.25,0,1,26,1,1,438,1
+CUST_54,48,Male,Married,Bachelors,Retired,59570,22,20562,48,8.11,Car,30976.4,2,5,0.52,98.55,1,1,27,2,2,325,1
+CUST_55,41,Male,Widowed,High School,Employed,51015,10,11352,24,10.08,Debt Consolidation,16324.8,3,4,0.32,88.49,4,2,3,3,2,605,1
+CUST_56,62,Male,Widowed,Bachelors,Retired,77876,39,18944,24,19.09,Education,21805.28,1,2,0.28,82.19,3,2,15,3,2,842,1
+CUST_57,52,Male,Divorced,PhD,Unemployed,61316,46,33329,12,15.76,Other,43534.36,1,4,0.71,98.99,1,2,18,1,5,420,1
+CUST_58,65,Male,Single,PhD,Unemployed,41439,197,14178,36,20.71,Business,10359.75,6,1,0.25,95.46,2,1,9,3,1,425,1
+CUST_59,53,Male,Divorced,Bachelors,Self-Employed,18732,43,13412,24,21.93,Home Improvement,14236.32,9,1,0.76,92.13,1,1,19,0,2,651,1
+CUST_60,43,Female,Widowed,Bachelors,Employed,74043,160,6501,60,22.49,Debt Consolidation,44425.8,8,4,0.6,99.15,2,0,21,1,1,310,1
+CUST_61,26,Male,Widowed,High School,Employed,55265,8,22740,12,20.68,Car,22106.0,1,4,0.4,98.89,1,2,26,0,5,571,1
+CUST_62,30,Female,Widowed,PhD,Employed,36735,122,27756,24,8.14,Car,17265.45,3,5,0.47,92.06,0,2,19,1,0,829,1
+CUST_63,24,Female,Divorced,Masters,Unemployed,53511,221,19569,12,6.82,Education,39063.03,5,3,0.73,78.01,1,1,13,3,6,755,1
+CUST_64,42,Female,Married,PhD,Unemployed,36992,211,7005,36,22.56,Business,5178.88,5,2,0.14,80.65,0,1,22,1,3,394,1
+CUST_65,52,Female,Single,High School,Employed,77046,114,15237,12,11.32,Car,67800.48,7,0,0.88,98.25,2,0,1,1,3,527,1
+CUST_66,27,Male,Married,High School,Employed,64410,206,8169,60,9.1,Car,27052.2,10,2,0.42,95.78,5,1,23,3,6,679,1
+CUST_67,45,Male,Divorced,Bachelors,Unemployed,34634,218,21209,60,18.17,Other,4848.76,8,3,0.14,73.19,3,1,18,1,2,670,1
+CUST_68,53,Female,Single,PhD,Employed,30040,227,7473,12,9.88,Business,5106.8,7,5,0.17,94.62,4,2,14,0,2,365,1
+CUST_69,60,Male,Single,Masters,Employed,41525,80,6608,48,12.02,Home Improvement,26991.25,8,1,0.65,75.3,1,0,23,1,1,379,1
+CUST_70,65,Female,Divorced,Bachelors,Self-Employed,47635,120,21925,36,17.63,Home Improvement,34297.2,8,2,0.72,82.29,4,1,27,1,1,370,1
+CUST_71,33,Male,Single,Masters,Employed,36720,12,19733,24,11.06,Car,31579.2,5,2,0.86,89.7,1,1,2,0,3,832,1
+CUST_72,52,Male,Divorced,Bachelors,Self-Employed,32442,8,14067,36,13.73,Other,19789.62,8,0,0.61,79.39,2,2,8,3,2,540,1
+CUST_73,47,Male,Divorced,Masters,Employed,54451,122,8013,60,22.25,Home Improvement,37571.19,3,4,0.69,72.02,1,1,14,3,3,436,1
+CUST_74,25,Female,Single,PhD,Self-Employed,45770,147,4230,12,18.44,Education,12357.9,2,0,0.27,87.49,0,0,2,2,6,595,0
+CUST_75,57,Male,Single,Bachelors,Self-Employed,36214,79,10355,12,18.71,Other,15209.88,10,5,0.42,98.68,0,2,29,3,6,783,1
+CUST_76,32,Male,Single,High School,Self-Employed,28379,55,18001,36,8.22,Education,20432.88,3,5,0.72,81.8,2,2,21,0,5,768,1
+CUST_77,46,Male,Divorced,Bachelors,Employed,39793,181,9418,60,13.63,Education,31436.47,5,0,0.79,94.75,1,1,23,3,1,525,1
+CUST_78,23,Male,Single,Masters,Retired,63563,229,13717,48,17.28,Car,34959.65,1,4,0.55,90.99,3,0,25,1,5,449,1
+CUST_79,54,Female,Single,High School,Unemployed,19300,10,18228,48,9.33,Car,14089.0,10,4,0.73,70.43,5,2,4,1,6,474,1
+CUST_80,27,Female,Married,Masters,Self-Employed,52386,114,23979,24,11.42,Business,24097.56,10,2,0.46,72.49,2,2,10,0,6,700,1
+CUST_81,62,Male,Single,PhD,Self-Employed,45702,99,3355,36,22.7,Car,7769.34,6,4,0.17,75.89,3,1,1,0,3,844,1
+CUST_82,31,Male,Divorced,High School,Unemployed,44265,139,1460,48,15.64,Home Improvement,25231.05,8,2,0.57,82.7,1,1,4,2,1,496,1
+CUST_83,56,Male,Widowed,Bachelors,Employed,47326,238,25496,12,23.49,Home Improvement,11831.5,8,4,0.25,92.03,2,0,21,0,2,608,0
+CUST_84,52,Male,Divorced,Masters,Unemployed,42284,104,19590,24,16.99,Business,35941.4,3,5,0.85,86.3,2,1,19,1,1,345,1
+CUST_85,54,Male,Single,High School,Unemployed,40102,58,10718,48,6.02,Home Improvement,20051.0,8,3,0.5,97.3,3,2,17,2,4,731,1
+CUST_86,28,Male,Widowed,High School,Retired,33226,113,15733,12,21.38,Car,19271.08,8,2,0.58,79.96,5,0,26,3,5,748,0
+CUST_87,22,Female,Married,High School,Retired,23897,185,26682,48,6.01,Education,19834.51,10,3,0.83,91.39,4,0,0,1,2,525,1
+CUST_88,34,Male,Single,PhD,Employed,52777,222,3715,24,13.22,Home Improvement,15305.33,7,0,0.29,86.45,4,2,30,1,0,310,1
+CUST_89,33,Female,Married,Masters,Employed,62386,114,17636,24,5.03,Debt Consolidation,40550.9,10,1,0.65,77.04,1,0,14,3,1,358,1
+CUST_90,30,Male,Married,High School,Unemployed,51999,136,4336,24,13.08,Car,18719.64,9,1,0.36,93.1,0,1,22,0,3,623,1
+CUST_91,57,Female,Single,Bachelors,Self-Employed,52248,203,18445,36,24.56,Debt Consolidation,15674.4,10,5,0.3,88.38,1,1,5,1,1,742,1
+CUST_92,54,Male,Married,Bachelors,Self-Employed,46363,119,12336,60,18.32,Other,40335.81,4,5,0.87,95.41,5,1,14,1,3,580,1
+CUST_93,25,Male,Single,High School,Retired,48989,226,25026,36,12.98,Other,8818.02,8,4,0.18,83.53,3,0,26,2,2,317,1
+CUST_94,53,Female,Widowed,Bachelors,Employed,23784,115,15913,12,22.4,Debt Consolidation,7135.2,7,0,0.3,92.18,4,2,19,0,5,498,1
+CUST_95,36,Male,Divorced,PhD,Unemployed,50257,87,11228,24,6.65,Education,6030.84,8,1,0.12,92.47,3,1,21,1,3,431,1
+CUST_96,53,Female,Married,PhD,Employed,50642,20,15086,12,16.72,Education,25827.42,1,4,0.51,94.64,0,1,13,1,1,560,1
+CUST_97,45,Male,Married,High School,Retired,43820,112,676,48,14.18,Debt Consolidation,19280.8,4,2,0.44,96.01,1,1,18,2,5,574,1
+CUST_98,37,Male,Single,Bachelors,Employed,47460,205,-6163,12,19.9,Car,25153.8,8,4,0.53,90.5,2,2,25,0,4,729,1
+CUST_99,62,Female,Single,Masters,Retired,46586,139,11939,60,12.25,Education,18168.54,8,5,0.39,96.78,2,1,20,3,0,588,1
+CUST_100,49,Male,Married,Bachelors,Retired,74922,22,7427,12,17.83,Car,28470.36,5,5,0.38,85.22,4,0,30,3,3,508,1
+CUST_101,58,Male,Married,Masters,Employed,40127,196,6024,36,10.3,Education,30095.25,10,0,0.75,79.14,1,0,5,2,2,732,0
+CUST_102,35,Male,Single,PhD,Unemployed,48770,185,3711,48,16.14,Other,19995.7,3,4,0.41,78.18,4,2,1,2,5,423,1
+CUST_103,45,Female,Widowed,High School,Unemployed,67648,180,-1931,12,14.96,Education,23676.8,1,5,0.35,94.88,5,0,6,0,0,812,0
+CUST_104,49,Female,Widowed,High School,Retired,51829,206,7811,36,16.33,Car,19695.02,8,4,0.38,75.45,2,0,19,3,0,323,1
+CUST_105,30,Male,Widowed,PhD,Employed,60707,171,14895,48,5.86,Education,37638.34,1,0,0.62,74.4,5,0,8,1,5,624,0
+CUST_106,29,Female,Divorced,Bachelors,Self-Employed,57304,118,28134,36,5.62,Car,46416.24,6,5,0.81,85.14,5,1,10,3,2,532,1
+CUST_107,21,Female,Married,Masters,Self-Employed,50958,36,20061,36,22.93,Home Improvement,16816.14,7,0,0.33,86.77,0,1,5,2,5,651,1
+CUST_108,27,Male,Single,Masters,Retired,59470,204,2929,36,13.57,Other,32113.8,3,2,0.54,86.43,0,1,28,0,3,825,1
+CUST_109,32,Male,Divorced,Bachelors,Employed,47574,97,16583,48,6.71,Debt Consolidation,14272.2,5,5,0.3,75.62,1,1,29,1,1,346,1
+CUST_110,50,Male,Single,Masters,Retired,30298,72,15883,48,17.57,Business,9392.38,4,3,0.31,84.28,4,0,28,2,5,682,0
+CUST_111,32,Male,Divorced,PhD,Retired,57683,175,11833,12,18.01,Car,30571.99,7,1,0.53,98.52,5,0,20,3,3,635,0
+CUST_112,49,Male,Divorced,High School,Retired,42521,47,15290,36,11.79,Home Improvement,24662.18,5,4,0.58,89.22,0,0,25,1,3,494,1
+CUST_113,58,Male,Divorced,Bachelors,Self-Employed,78616,49,22038,12,24.88,Education,45597.28,1,4,0.58,78.31,2,1,29,1,1,462,1
+CUST_114,41,Male,Widowed,Masters,Unemployed,53029,53,5334,36,13.27,Other,26514.5,4,2,0.5,81.2,0,1,5,0,4,718,1
+CUST_115,48,Male,Married,Bachelors,Self-Employed,52738,107,32873,36,7.3,Other,26369.0,1,1,0.5,91.8,2,1,25,0,2,537,1
+CUST_116,50,Male,Widowed,High School,Self-Employed,47303,148,21124,48,19.46,Business,16556.05,7,3,0.35,88.48,2,2,5,2,1,837,1
+CUST_117,39,Male,Married,High School,Self-Employed,80419,54,28264,60,11.56,Education,8041.9,10,2,0.1,89.19,2,0,3,3,3,621,0
+CUST_118,42,Female,Single,Bachelors,Employed,63660,171,8350,24,16.38,Business,8912.4,8,5,0.14,95.39,2,2,21,2,4,617,1
+CUST_119,38,Female,Widowed,Masters,Employed,51979,10,1198,36,8.69,Car,16633.28,5,0,0.32,93.83,5,0,15,1,4,544,1
+CUST_120,55,Male,Divorced,Masters,Unemployed,52824,109,14823,36,24.83,Car,17431.92,7,4,0.33,70.47,4,2,10,2,6,480,1
+CUST_121,50,Female,Divorced,High School,Employed,67448,237,22651,60,23.77,Debt Consolidation,43841.2,5,5,0.65,99.63,2,0,5,3,5,708,0
+CUST_122,21,Female,Divorced,Masters,Retired,52432,156,21756,12,12.06,Debt Consolidation,19924.16,10,0,0.38,88.87,4,0,17,3,4,783,0
+CUST_123,48,Female,Single,High School,Unemployed,50924,126,12928,24,10.66,Business,41757.68,10,5,0.82,70.68,3,0,19,3,0,561,1
+CUST_124,33,Male,Divorced,PhD,Self-Employed,81531,48,12851,12,5.83,Debt Consolidation,61963.56,6,4,0.76,85.38,1,1,0,1,0,305,1
+CUST_125,38,Female,Divorced,Bachelors,Retired,28517,35,20949,48,23.76,Education,23098.77,5,4,0.81,99.56,2,2,5,0,5,665,1
+CUST_126,43,Female,Widowed,Masters,Employed,30008,168,5581,48,24.84,Home Improvement,6301.68,4,1,0.21,93.16,3,0,27,0,5,714,0
+CUST_127,62,Female,Single,PhD,Self-Employed,46184,74,20591,60,17.76,Other,23092.0,7,0,0.5,86.64,1,2,23,0,5,308,1
+CUST_128,28,Female,Married,Bachelors,Self-Employed,18913,50,12584,60,15.52,Debt Consolidation,5863.03,5,3,0.31,96.27,3,1,17,3,3,326,1
+CUST_129,51,Male,Widowed,Masters,Unemployed,53511,205,12090,24,9.32,Home Improvement,42273.69,5,4,0.79,93.82,5,2,0,0,3,714,1
+CUST_130,38,Male,Divorced,Bachelors,Unemployed,20816,209,8059,12,24.76,Debt Consolidation,13114.08,9,3,0.63,76.15,3,2,24,2,1,717,1
+CUST_131,22,Female,Married,PhD,Self-Employed,46401,6,19174,48,15.35,Home Improvement,40832.88,8,1,0.88,89.88,0,1,16,2,4,836,1
+CUST_132,65,Female,Divorced,Masters,Retired,40498,152,17776,12,16.7,Other,24298.8,6,0,0.6,72.66,4,1,22,1,2,455,1
+CUST_133,24,Male,Single,PhD,Retired,22675,156,16532,60,23.47,Business,17006.25,4,0,0.75,87.23,1,0,6,0,4,664,0
+CUST_134,45,Female,Widowed,Masters,Self-Employed,59060,127,19433,48,11.73,Home Improvement,50201.0,10,2,0.85,84.91,1,1,17,1,1,450,1
+CUST_135,57,Male,Married,Masters,Self-Employed,53688,223,19734,24,22.26,Debt Consolidation,20938.32,8,2,0.39,92.42,0,0,7,0,1,821,0
+CUST_136,50,Male,Married,PhD,Unemployed,41527,80,20184,36,17.58,Education,4983.24,2,2,0.12,70.22,3,2,0,1,6,321,1
+CUST_137,47,Male,Married,Masters,Employed,30121,109,18202,48,6.33,Other,25602.85,1,5,0.85,86.28,0,0,4,3,5,515,1
+CUST_138,26,Male,Married,High School,Self-Employed,25543,152,19067,60,16.98,Home Improvement,7918.33,5,3,0.31,82.19,2,0,27,1,4,714,0
+CUST_139,28,Male,Married,Bachelors,Unemployed,48158,140,18820,60,13.52,Car,29376.38,5,1,0.61,88.32,0,2,16,3,0,444,1
+CUST_140,55,Female,Divorced,Bachelors,Unemployed,43688,236,16284,48,5.86,Business,5679.44,9,4,0.13,73.36,1,0,27,1,6,793,0
+CUST_141,36,Female,Single,Bachelors,Self-Employed,70628,215,24032,36,20.19,Other,50145.88,6,1,0.71,73.92,5,1,10,0,6,396,1
+CUST_142,50,Male,Single,High School,Retired,47635,108,1491,24,14.36,Business,40489.75,4,1,0.85,83.14,2,0,22,3,6,499,1
+CUST_143,27,Female,Divorced,PhD,Self-Employed,37889,212,17778,24,14.75,Education,6441.13,10,5,0.17,93.21,2,0,3,2,4,417,1
+CUST_144,50,Female,Divorced,Bachelors,Employed,54582,95,10488,12,19.26,Business,43119.78,6,4,0.79,83.32,4,1,22,2,3,544,1
+CUST_145,29,Female,Divorced,PhD,Employed,18578,66,12039,24,18.6,Car,13561.94,9,4,0.73,78.96,0,2,5,1,5,812,1
+CUST_146,63,Male,Divorced,Masters,Employed,63663,9,28400,24,21.94,Car,42654.21,5,3,0.67,78.63,5,1,21,2,5,537,1
+CUST_147,35,Female,Widowed,High School,Retired,37936,235,23056,36,5.59,Home Improvement,22002.88,3,2,0.58,80.18,4,1,19,0,5,663,1
+CUST_148,34,Female,Widowed,PhD,Retired,25044,48,7458,48,6.87,Debt Consolidation,8014.08,8,5,0.32,86.2,1,1,1,2,1,600,1
+CUST_149,29,Female,Single,Masters,Retired,71224,89,10499,36,10.72,Business,57691.44,6,0,0.81,87.27,5,0,21,3,1,313,1
+CUST_150,34,Female,Widowed,PhD,Employed,62043,174,16770,12,12.32,Debt Consolidation,47152.68,8,0,0.76,79.79,2,2,22,1,2,751,1
+CUST_151,26,Female,Married,Masters,Employed,51498,200,7603,36,21.62,Business,18024.3,4,5,0.35,92.99,5,1,25,1,0,460,1
+CUST_152,57,Male,Widowed,Bachelors,Retired,33431,201,8338,60,21.34,Education,29753.59,5,3,0.89,73.62,5,1,5,3,3,778,1
+CUST_153,31,Male,Single,Masters,Retired,67221,87,13218,48,11.52,Car,34282.71,7,5,0.51,90.5,3,1,21,1,5,365,1
+CUST_154,59,Female,Single,PhD,Retired,32373,91,-5510,12,6.44,Home Improvement,20071.26,3,5,0.62,73.9,3,0,12,2,0,356,1
+CUST_155,54,Female,Single,Masters,Retired,46837,114,10025,36,21.35,Other,40279.82,6,0,0.86,81.66,5,2,15,2,1,636,1
+CUST_156,30,Female,Married,Masters,Employed,63527,20,20105,36,17.02,Education,15246.48,7,3,0.24,82.36,4,0,9,3,6,558,1
+CUST_157,50,Female,Married,Masters,Retired,41785,229,9849,60,17.12,Home Improvement,9610.55,7,5,0.23,71.8,2,2,10,1,4,455,1
+CUST_158,32,Female,Divorced,PhD,Retired,67095,119,17115,48,14.24,Other,20128.5,7,5,0.3,81.55,4,1,0,3,2,433,1
+CUST_159,33,Male,Divorced,High School,Unemployed,52358,103,20296,12,5.54,Home Improvement,19372.46,6,2,0.37,81.83,4,0,2,2,2,378,1
+CUST_160,42,Male,Single,High School,Retired,78306,93,18335,36,22.91,Education,26624.04,8,0,0.34,90.64,5,1,6,1,3,601,1
+CUST_161,50,Female,Divorced,High School,Employed,29319,236,21300,12,21.31,Other,12900.36,1,1,0.44,94.66,4,0,19,2,5,768,0
+CUST_162,63,Male,Single,Masters,Employed,53045,134,13810,12,16.86,Home Improvement,36070.6,6,2,0.68,95.22,0,2,22,1,2,565,1
+CUST_163,50,Female,Single,PhD,Retired,58318,23,12042,12,18.23,Education,39656.24,9,2,0.68,99.47,3,0,19,0,4,401,1
+CUST_164,54,Male,Single,PhD,Employed,60273,99,17464,60,22.15,Other,28328.31,8,3,0.47,79.04,3,1,8,3,6,517,1
+CUST_165,26,Female,Widowed,PhD,Self-Employed,64358,187,19403,12,22.81,Debt Consolidation,17376.66,3,5,0.27,86.82,3,0,25,3,4,349,1
+CUST_166,24,Female,Widowed,High School,Self-Employed,36951,9,26234,24,14.52,Home Improvement,10715.79,4,5,0.29,77.22,5,1,27,0,3,406,1
+CUST_167,40,Female,Single,Masters,Self-Employed,55468,177,7582,12,7.06,Home Improvement,16085.72,5,4,0.29,75.38,3,1,0,0,4,764,1
+CUST_168,48,Female,Married,Masters,Retired,51850,91,29126,12,22.76,Home Improvement,14518.0,9,2,0.28,96.55,4,0,11,3,6,708,0
+CUST_169,28,Female,Divorced,Masters,Self-Employed,79426,62,22771,24,8.37,Home Improvement,23827.8,1,1,0.3,93.75,4,0,8,3,4,730,0
+CUST_170,62,Female,Married,High School,Self-Employed,51901,59,12244,12,19.93,Business,45153.87,10,5,0.87,72.91,3,1,28,3,0,814,1
+CUST_171,62,Male,Widowed,Bachelors,Unemployed,57188,126,7550,48,14.11,Education,25162.72,7,0,0.44,99.37,0,0,17,2,3,823,0
+CUST_172,42,Male,Widowed,High School,Unemployed,71301,81,28721,48,5.15,Car,13547.19,10,5,0.19,70.69,2,1,26,3,1,703,1
+CUST_173,51,Male,Married,Bachelors,Retired,50404,191,6553,60,5.29,Home Improvement,6048.48,3,1,0.12,77.12,3,2,14,2,3,625,1
+CUST_174,22,Female,Widowed,Bachelors,Employed,43339,150,14407,48,23.61,Debt Consolidation,19069.16,5,0,0.44,79.85,5,0,15,2,5,794,0
+CUST_175,62,Male,Divorced,Bachelors,Employed,44924,108,12331,24,5.97,Car,18868.08,3,4,0.42,79.33,1,2,23,1,4,810,1
+CUST_176,61,Male,Married,Bachelors,Retired,76204,139,17913,24,22.94,Education,25909.36,8,0,0.34,82.36,0,0,26,2,6,727,0
+CUST_177,24,Female,Married,High School,Unemployed,60330,204,10026,24,15.4,Debt Consolidation,7239.6,4,1,0.12,72.57,0,0,22,0,4,586,0
+CUST_178,25,Female,Widowed,High School,Employed,67394,56,1817,24,7.84,Home Improvement,37740.64,6,5,0.56,83.61,5,0,23,2,3,671,0
+CUST_179,47,Female,Single,PhD,Unemployed,50584,128,9211,48,16.65,Business,20739.44,7,3,0.41,77.82,2,1,1,3,6,681,1
+CUST_180,52,Male,Single,High School,Retired,69750,54,24349,12,8.83,Debt Consolidation,48127.5,6,0,0.69,92.68,0,0,21,3,4,357,1
+CUST_181,24,Male,Single,High School,Unemployed,66137,10,12903,48,19.93,Other,21163.84,9,5,0.32,87.05,5,0,9,2,5,456,1
+CUST_182,46,Male,Single,Masters,Unemployed,50039,113,18123,12,20.64,Other,12009.36,8,0,0.24,72.71,0,0,4,2,2,751,0
+CUST_183,41,Male,Widowed,Bachelors,Unemployed,61458,230,19161,60,24.92,Home Improvement,14135.34,8,5,0.23,71.43,5,2,22,2,4,525,1
+CUST_184,33,Female,Divorced,PhD,Unemployed,20611,57,17467,36,12.14,Car,7213.85,2,5,0.35,71.73,2,2,8,3,4,803,1
+CUST_185,56,Female,Single,Bachelors,Unemployed,40506,90,15342,24,6.65,Car,25923.84,9,0,0.64,84.74,4,2,29,3,1,660,1
+CUST_186,52,Female,Married,High School,Self-Employed,48393,124,16152,24,11.9,Education,7742.88,5,1,0.16,76.65,0,2,21,1,1,641,1
+CUST_187,22,Male,Single,High School,Unemployed,35898,240,9349,60,13.51,Education,6820.62,4,2,0.19,76.94,5,0,14,0,5,654,0
+CUST_188,48,Female,Single,Masters,Retired,40540,205,-546,60,11.46,Education,17837.6,7,3,0.44,83.16,0,0,9,2,5,740,0
+CUST_189,53,Female,Widowed,PhD,Unemployed,70512,199,3113,12,16.99,Car,23268.96,4,5,0.33,74.86,3,1,3,0,3,762,1
+CUST_190,39,Female,Divorced,Bachelors,Self-Employed,28642,179,18163,12,13.9,Education,9165.44,4,1,0.32,71.55,3,1,12,3,5,685,1
+CUST_191,34,Male,Married,Masters,Employed,46483,158,22012,60,17.15,Debt Consolidation,6972.45,3,1,0.15,78.54,4,1,25,2,6,430,1
+CUST_192,59,Female,Widowed,Bachelors,Unemployed,10000,201,10576,36,6.21,Debt Consolidation,5000.0,3,0,0.5,87.33,4,2,11,2,2,724,1
+CUST_193,35,Female,Divorced,High School,Unemployed,45761,221,12345,12,14.13,Business,26541.38,2,5,0.58,76.32,4,0,17,3,1,420,1
+CUST_194,60,Male,Divorced,PhD,Self-Employed,67912,193,17304,36,13.65,Debt Consolidation,26485.68,5,2,0.39,72.76,3,0,30,2,6,392,1
+CUST_195,48,Female,Married,Masters,Unemployed,67476,124,9848,12,12.32,Car,31713.72,2,4,0.47,84.89,5,0,10,0,4,425,1
+CUST_196,65,Male,Single,PhD,Employed,62015,114,15616,36,24.94,Other,15503.75,8,4,0.25,84.07,5,2,21,0,2,502,1
+CUST_197,39,Female,Widowed,Masters,Retired,62486,71,14310,48,15.41,Other,46239.64,6,5,0.74,97.13,1,1,9,2,5,746,1
+CUST_198,42,Female,Married,PhD,Employed,49854,20,22190,12,20.1,Other,5483.94,5,5,0.11,88.59,2,2,5,0,2,618,1
+CUST_199,34,Male,Widowed,Masters,Unemployed,28456,126,18628,24,14.78,Car,6544.88,7,2,0.23,76.12,3,1,8,2,0,780,1
+CUST_200,41,Male,Single,PhD,Employed,29043,177,15028,48,24.33,Debt Consolidation,18587.52,5,1,0.64,99.37,2,2,6,0,4,573,1
+CUST_201,58,Male,Widowed,Bachelors,Self-Employed,50657,139,-4649,60,8.14,Education,37486.18,5,0,0.74,87.44,2,0,6,3,1,570,1
+CUST_202,46,Male,Divorced,PhD,Retired,75670,174,12118,12,11.16,Home Improvement,24971.1,5,5,0.33,82.15,1,0,28,0,1,300,1
+CUST_203,29,Female,Divorced,PhD,Retired,62678,221,14551,36,20.16,Business,53903.08,7,0,0.86,79.25,0,0,19,1,3,714,0
+CUST_204,60,Male,Widowed,High School,Employed,58860,90,2446,12,5.1,Debt Consolidation,30607.2,2,5,0.52,77.99,1,1,16,0,0,302,1
+CUST_205,64,Male,Divorced,Masters,Retired,64918,150,4855,60,5.24,Other,53881.94,9,3,0.83,85.84,1,2,9,0,5,492,1
+CUST_206,28,Female,Divorced,Bachelors,Self-Employed,44330,221,15156,12,11.26,Other,26598.0,8,4,0.6,74.25,3,0,30,0,5,588,0
+CUST_207,35,Male,Married,High School,Employed,88265,102,14150,12,23.11,Business,60020.2,3,1,0.68,89.05,0,1,13,3,3,817,1
+CUST_208,55,Female,Single,Bachelors,Employed,47202,105,21648,48,7.52,Home Improvement,23601.0,10,0,0.5,84.66,4,1,28,2,6,342,1
+CUST_209,59,Male,Divorced,Bachelors,Retired,64421,240,3527,60,11.09,Business,28989.45,2,5,0.45,72.5,4,0,30,0,6,724,0
+CUST_210,34,Female,Single,High School,Retired,25936,8,15736,24,12.44,Debt Consolidation,18414.56,3,0,0.71,88.83,1,0,7,2,0,313,1
+CUST_211,34,Female,Single,Bachelors,Unemployed,46200,62,16020,36,5.2,Home Improvement,32340.0,10,0,0.7,94.97,2,0,11,1,1,395,1
+CUST_212,48,Male,Single,PhD,Unemployed,78110,217,25416,12,22.25,Business,10154.3,8,4,0.13,97.85,4,1,6,3,5,796,1
+CUST_213,48,Male,Married,Masters,Self-Employed,27435,85,32168,24,6.42,Car,6858.75,3,4,0.25,91.33,2,2,5,1,3,304,1
+CUST_214,56,Female,Single,High School,Employed,58444,38,20028,24,8.69,Other,50261.84,5,3,0.86,79.53,1,0,2,2,4,738,0
+CUST_215,30,Female,Single,Bachelors,Unemployed,68984,20,24194,24,13.56,Car,29663.12,10,0,0.43,85.86,0,2,14,1,5,543,1
+CUST_216,22,Female,Married,PhD,Employed,58055,158,31112,12,16.12,Business,47605.1,10,2,0.82,87.35,3,2,3,2,4,534,1
+CUST_217,38,Male,Single,Masters,Employed,19441,75,15524,48,14.02,Education,14580.75,10,5,0.75,83.66,4,1,26,0,1,643,1
+CUST_218,57,Male,Widowed,High School,Unemployed,55108,211,32622,24,22.06,Business,14328.08,2,4,0.26,95.91,4,1,2,1,5,729,1
+CUST_219,63,Female,Divorced,Masters,Employed,62604,103,22258,12,21.51,Debt Consolidation,11268.72,7,5,0.18,87.22,4,1,27,2,1,608,1
+CUST_220,54,Female,Single,PhD,Employed,48289,10,7115,24,20.51,Home Improvement,22212.94,5,0,0.46,71.89,2,2,13,3,1,768,1
+CUST_221,42,Female,Divorced,Masters,Retired,35547,167,21843,24,5.56,Education,18839.91,3,5,0.53,82.75,5,0,28,3,6,807,0
+CUST_222,47,Male,Single,High School,Employed,57660,207,20903,48,21.27,Debt Consolidation,47857.8,6,0,0.83,80.34,4,1,14,0,3,368,1
+CUST_223,35,Male,Widowed,Masters,Employed,64163,89,3690,24,10.81,Car,16040.75,5,5,0.25,94.19,3,0,24,3,2,370,1
+CUST_224,58,Female,Single,Masters,Self-Employed,64124,162,13690,12,5.98,Car,55787.88,1,2,0.87,91.35,1,0,22,1,0,408,1
+CUST_225,31,Male,Married,Masters,Self-Employed,70464,117,15346,12,21.86,Home Improvement,54257.28,8,3,0.77,84.45,5,0,24,1,4,344,1
+CUST_226,57,Male,Divorced,Bachelors,Employed,74771,6,21137,48,11.68,Other,53087.41,7,4,0.71,94.47,0,1,25,2,2,313,1
+CUST_227,65,Male,Widowed,Bachelors,Unemployed,46522,144,26011,12,22.18,Home Improvement,6047.86,3,5,0.13,84.34,3,2,7,0,6,578,1
+CUST_228,42,Male,Divorced,Bachelors,Employed,53806,209,6351,48,9.45,Education,41430.62,10,2,0.77,73.66,5,2,27,1,2,679,1
+CUST_229,58,Female,Single,High School,Unemployed,54387,184,18850,60,9.14,Other,28825.11,3,0,0.53,93.91,0,2,12,2,2,432,1
+CUST_230,22,Female,Married,Bachelors,Self-Employed,71448,223,16686,36,19.92,Other,35009.52,5,5,0.49,88.24,5,1,5,3,3,847,1
+CUST_231,32,Male,Divorced,PhD,Unemployed,52126,116,453,36,6.61,Other,31275.6,3,1,0.6,74.9,1,2,21,3,0,546,1
+CUST_232,36,Male,Widowed,Bachelors,Self-Employed,46442,131,3022,60,16.91,Other,24149.84,10,4,0.52,94.36,3,2,19,1,4,552,1
+CUST_233,50,Male,Widowed,High School,Unemployed,82592,79,4614,48,13.4,Debt Consolidation,55336.64,8,5,0.67,72.28,4,2,25,1,4,362,1
+CUST_234,51,Female,Married,High School,Retired,36174,220,10329,12,10.88,Car,10128.72,6,0,0.28,93.93,2,2,18,1,2,545,1
+CUST_235,46,Male,Divorced,Bachelors,Self-Employed,75274,208,18705,36,10.7,Debt Consolidation,63982.9,6,1,0.85,89.58,3,0,14,3,0,774,0
+CUST_236,64,Male,Widowed,Bachelors,Employed,67775,9,28927,48,5.11,Other,49475.75,1,3,0.73,71.15,0,2,5,0,3,467,1
+CUST_237,27,Male,Widowed,Masters,Retired,63903,63,18599,48,18.77,Car,10224.48,8,1,0.16,96.03,2,2,27,2,2,478,1
+CUST_238,48,Female,Widowed,Bachelors,Retired,67720,96,576,48,12.23,Home Improvement,27765.2,2,2,0.41,84.11,0,1,30,3,6,800,1
+CUST_239,48,Male,Married,PhD,Self-Employed,32695,111,13017,12,17.01,Debt Consolidation,23867.35,10,0,0.73,94.62,3,0,12,2,1,578,1
+CUST_240,60,Female,Single,PhD,Unemployed,62248,237,601,36,20.31,Other,41083.68,9,0,0.66,94.69,5,1,6,0,1,805,1
+CUST_241,47,Female,Married,Bachelors,Self-Employed,39651,61,12465,24,14.21,Education,5154.63,5,5,0.13,84.02,2,1,11,3,4,307,1
+CUST_242,38,Female,Married,Masters,Employed,50772,100,15120,24,23.22,Car,14723.88,4,3,0.29,73.18,2,1,19,3,6,391,1
+CUST_243,25,Male,Married,Masters,Unemployed,61978,88,14007,12,22.39,Car,22312.08,8,3,0.36,88.67,4,2,17,1,0,413,1
+CUST_244,41,Female,Widowed,Masters,Retired,50293,54,17136,24,20.46,Other,19111.34,2,1,0.38,93.36,3,0,13,3,3,674,0
+CUST_245,56,Male,Widowed,Masters,Employed,38720,148,14808,48,9.44,Education,20908.8,5,5,0.54,76.9,2,1,7,0,0,773,1
+CUST_246,38,Male,Married,PhD,Unemployed,44953,163,13576,12,9.01,Car,6293.42,10,3,0.14,75.67,3,0,17,1,2,564,1
+CUST_247,44,Male,Divorced,High School,Employed,51022,17,22954,36,22.95,Debt Consolidation,10204.4,2,0,0.2,91.07,4,0,28,0,0,455,1
+CUST_248,57,Male,Single,PhD,Employed,53403,107,14039,60,8.14,Debt Consolidation,25099.41,5,3,0.47,79.8,5,0,10,1,6,759,0
+CUST_249,57,Female,Widowed,PhD,Unemployed,45896,35,15691,24,19.89,Education,25701.76,7,3,0.56,86.63,2,1,28,2,6,783,1
+CUST_250,36,Female,Divorced,Bachelors,Self-Employed,30229,107,17516,48,18.7,Business,11789.31,5,0,0.39,79.45,3,0,2,0,0,599,0
+CUST_251,61,Female,Widowed,PhD,Employed,40065,111,21235,12,22.26,Car,24039.0,1,0,0.6,87.54,5,2,8,0,1,542,1
+CUST_252,29,Male,Married,PhD,Retired,52986,183,6745,24,23.16,Debt Consolidation,47157.54,4,2,0.89,80.4,0,2,14,3,5,813,1
+CUST_253,31,Male,Widowed,PhD,Retired,63198,163,12057,48,5.23,Debt Consolidation,49926.42,5,4,0.79,94.35,3,1,15,3,4,565,1
+CUST_254,41,Female,Divorced,High School,Unemployed,83688,7,-4346,12,13.49,Home Improvement,17574.48,1,0,0.21,89.67,0,2,5,3,6,615,1
+CUST_255,56,Male,Single,PhD,Retired,45620,53,7245,24,15.31,Car,9124.0,1,2,0.2,87.16,2,1,16,1,1,495,1
+CUST_256,36,Female,Widowed,Masters,Self-Employed,55026,209,17513,24,5.42,Education,46221.84,7,4,0.84,97.87,5,2,22,3,2,515,1
+CUST_257,49,Male,Divorced,Masters,Unemployed,54292,20,20668,12,18.37,Education,20630.96,2,5,0.38,85.32,5,0,13,2,1,763,0
+CUST_258,31,Female,Widowed,PhD,Unemployed,45205,156,28945,12,6.2,Home Improvement,5876.65,3,1,0.13,82.06,3,0,4,2,1,786,0
+CUST_259,42,Female,Married,Bachelors,Retired,46804,240,11244,60,13.29,Car,33230.84,3,4,0.71,85.27,0,1,22,2,6,776,1
+CUST_260,23,Female,Married,High School,Employed,35564,66,15144,60,17.15,Debt Consolidation,5334.6,9,5,0.15,92.77,1,1,16,3,2,720,1
+CUST_261,54,Male,Divorced,Masters,Employed,27292,7,29356,60,11.56,Education,21833.6,8,1,0.8,98.46,4,1,29,2,4,394,1
+CUST_262,57,Male,Widowed,Masters,Self-Employed,28683,103,1188,60,5.15,Home Improvement,22372.74,2,1,0.78,78.18,2,2,28,2,4,738,1
+CUST_263,22,Male,Married,High School,Retired,51427,129,17667,60,15.1,Car,38570.25,7,2,0.75,88.2,3,2,8,1,0,336,1
+CUST_264,44,Female,Divorced,PhD,Self-Employed,38534,85,27458,60,9.05,Car,16569.62,3,0,0.43,84.15,3,0,25,0,0,741,0
+CUST_265,42,Male,Married,Masters,Self-Employed,75359,190,21556,12,18.42,Home Improvement,33911.55,4,4,0.45,83.57,0,0,4,0,6,778,0
+CUST_266,46,Female,Widowed,Masters,Employed,54573,170,-6512,24,10.91,Home Improvement,9277.41,2,3,0.17,91.86,1,2,20,3,0,768,1
+CUST_267,29,Female,Widowed,PhD,Employed,57569,69,-6020,12,11.81,Car,24754.67,6,2,0.43,86.46,3,0,0,1,3,466,1
+CUST_268,49,Male,Married,Bachelors,Retired,54676,92,20496,36,12.35,Car,20776.88,4,3,0.38,99.94,4,1,10,2,2,482,1
+CUST_269,61,Female,Married,High School,Employed,38274,182,18570,12,10.4,Car,6889.32,2,1,0.18,87.3,4,1,28,2,1,702,1
+CUST_270,51,Female,Single,PhD,Retired,46597,42,15150,24,11.95,Car,40539.39,2,2,0.87,70.44,5,0,26,2,5,768,0
+CUST_271,31,Male,Widowed,High School,Self-Employed,45853,113,26304,24,22.58,Car,40809.17,9,4,0.89,96.08,1,2,21,2,1,525,1
+CUST_272,33,Male,Married,High School,Unemployed,49342,102,15787,36,10.83,Debt Consolidation,42434.12,8,4,0.86,95.01,2,2,12,0,1,539,1
+CUST_273,32,Female,Divorced,Bachelors,Employed,51591,92,17106,24,23.34,Education,8254.56,6,2,0.16,84.2,5,0,28,3,6,595,0
+CUST_274,55,Male,Married,Bachelors,Self-Employed,62491,89,18939,48,13.15,Other,30620.59,6,2,0.49,83.18,1,1,16,3,1,467,1
+CUST_275,57,Female,Single,High School,Self-Employed,78198,197,9231,48,13.52,Education,54738.6,10,4,0.7,78.35,5,0,7,1,4,403,1
+CUST_276,54,Female,Single,Bachelors,Self-Employed,48399,162,9399,36,24.82,Debt Consolidation,17423.64,8,5,0.36,96.5,1,0,11,2,3,615,0
+CUST_277,32,Female,Divorced,PhD,Unemployed,37384,25,14003,36,13.33,Car,14953.6,4,2,0.4,84.92,5,2,5,0,5,532,1
+CUST_278,29,Male,Married,Masters,Retired,29327,93,21410,36,15.32,Other,14076.96,3,0,0.48,98.09,3,1,8,1,5,350,1
+CUST_279,39,Female,Married,High School,Self-Employed,69827,156,21243,60,6.68,Business,27232.53,9,1,0.39,80.45,1,2,24,1,6,810,1
+CUST_280,51,Female,Married,High School,Self-Employed,55638,117,4846,12,20.43,Business,43397.64,9,5,0.78,90.62,5,2,22,0,6,300,1
+CUST_281,53,Female,Single,High School,Self-Employed,49284,9,8472,60,19.05,Education,7392.6,5,3,0.15,83.89,3,0,24,3,4,395,1
+CUST_282,53,Female,Widowed,Masters,Employed,58264,193,19825,48,5.27,Education,27966.72,8,0,0.48,98.68,5,2,15,2,0,568,1
+CUST_283,32,Male,Single,PhD,Employed,83815,29,19629,60,18.08,Business,24306.35,9,4,0.29,80.57,4,1,14,1,4,486,1
+CUST_284,60,Female,Married,High School,Retired,40088,52,8722,48,18.67,Business,12026.4,2,2,0.3,92.53,2,1,30,1,6,353,1
+CUST_285,64,Male,Divorced,High School,Employed,49264,19,14633,60,7.7,Other,6896.96,6,0,0.14,95.79,2,2,21,0,0,396,1
+CUST_286,54,Male,Single,Masters,Retired,64503,29,18826,48,16.02,Business,21931.02,7,0,0.34,75.67,5,2,12,1,4,703,1
+CUST_287,41,Male,Married,High School,Unemployed,53876,236,16392,36,8.1,Education,16162.8,4,0,0.3,98.12,0,1,1,0,4,435,1
+CUST_288,33,Female,Married,PhD,Employed,41884,36,15786,12,11.61,Car,29318.8,10,3,0.7,79.43,5,1,9,2,2,414,1
+CUST_289,29,Male,Divorced,High School,Employed,62367,126,17666,48,10.68,Education,11226.06,8,5,0.18,99.49,5,2,13,3,6,758,1
+CUST_290,61,Male,Widowed,High School,Self-Employed,57891,87,21840,60,22.8,Home Improvement,24314.22,3,0,0.42,75.0,0,2,12,3,1,389,1
+CUST_291,47,Female,Married,PhD,Employed,62076,165,10408,48,15.36,Debt Consolidation,7449.12,2,3,0.12,88.11,4,2,27,3,6,721,1
+CUST_292,38,Male,Divorced,PhD,Retired,34391,188,10023,36,14.18,Education,11005.12,7,2,0.32,97.76,0,0,19,1,3,523,1
+CUST_293,28,Male,Widowed,Masters,Self-Employed,61748,23,21044,36,5.62,Other,53103.28,7,0,0.86,99.45,3,1,16,0,0,460,1
+CUST_294,39,Male,Single,PhD,Self-Employed,36329,141,19613,24,8.64,Other,10535.41,6,0,0.29,84.44,1,0,27,0,2,625,0
+CUST_295,65,Male,Divorced,Bachelors,Employed,52849,201,9560,36,20.91,Home Improvement,23253.56,4,0,0.44,99.7,4,1,19,0,4,383,1
+CUST_296,55,Male,Married,PhD,Self-Employed,37769,46,14800,48,20.06,Home Improvement,25305.23,8,1,0.67,91.53,2,1,29,1,5,805,1
+CUST_297,26,Female,Single,Masters,Unemployed,57054,92,8633,36,5.19,Other,24533.22,3,2,0.43,87.99,5,0,3,3,6,421,1
+CUST_298,56,Male,Divorced,PhD,Retired,75850,224,16409,48,11.93,Car,65231.0,2,4,0.86,88.69,3,2,12,2,6,778,1
+CUST_299,28,Female,Single,PhD,Employed,51778,117,15827,60,12.06,Car,9837.82,5,2,0.19,87.91,3,0,2,2,1,646,0
+CUST_300,62,Female,Divorced,PhD,Retired,56472,150,22611,36,24.13,Education,23718.24,3,1,0.42,90.96,0,2,7,1,2,675,1
+CUST_301,40,Male,Married,High School,Retired,83296,137,10530,36,7.58,Home Improvement,74133.44,3,5,0.89,75.3,5,2,10,2,0,527,1
+CUST_302,26,Female,Married,High School,Employed,43602,172,5312,60,6.39,Debt Consolidation,17004.78,2,2,0.39,90.72,3,0,18,0,4,481,1
+CUST_303,25,Female,Married,High School,Retired,59515,55,1168,24,7.36,Car,10712.7,6,4,0.18,89.81,1,2,1,2,1,434,1
+CUST_304,63,Female,Widowed,High School,Unemployed,58794,137,7332,12,24.42,Debt Consolidation,23517.6,8,1,0.4,88.7,4,1,7,3,1,777,1
+CUST_305,56,Female,Divorced,Bachelors,Retired,43263,215,30714,48,8.07,Car,14709.42,3,2,0.34,82.88,2,1,1,3,5,490,1
+CUST_306,44,Female,Widowed,Bachelors,Unemployed,84671,111,5367,24,21.59,Debt Consolidation,74510.48,4,5,0.88,97.41,4,0,12,2,6,616,0
+CUST_307,30,Female,Single,Bachelors,Self-Employed,56140,213,18627,48,16.77,Debt Consolidation,11789.4,9,1,0.21,86.42,2,1,27,0,4,357,1
+CUST_308,45,Male,Single,PhD,Unemployed,53803,62,1067,24,15.24,Education,38738.16,1,2,0.72,93.29,4,1,9,0,2,560,1
+CUST_309,64,Male,Divorced,High School,Retired,41174,178,12832,48,14.7,Car,22233.96,10,4,0.54,89.88,1,0,20,1,3,670,0
+CUST_310,47,Male,Divorced,PhD,Retired,41038,234,8409,60,14.35,Car,7386.84,1,0,0.18,73.62,4,0,0,3,4,563,1
+CUST_311,53,Female,Widowed,Masters,Employed,39432,26,22342,60,24.23,Car,22870.56,9,2,0.58,98.59,3,1,24,2,3,529,1
+CUST_312,34,Female,Married,High School,Employed,68813,51,13372,36,17.05,Debt Consolidation,15138.86,9,3,0.22,99.57,1,0,7,2,3,348,1
+CUST_313,25,Female,Married,High School,Employed,60794,236,18228,60,10.54,Education,7903.22,7,2,0.13,77.16,0,2,3,1,0,337,1
+CUST_314,51,Male,Widowed,High School,Self-Employed,51572,41,19328,24,22.71,Business,14440.16,7,3,0.28,71.81,2,2,17,3,4,692,1
+CUST_315,56,Male,Single,Masters,Retired,28145,111,-1250,36,20.04,Business,7880.6,3,2,0.28,77.82,3,1,17,0,0,309,1
+CUST_316,42,Female,Married,High School,Self-Employed,34343,25,20974,24,6.2,Home Improvement,8242.32,9,1,0.24,74.46,1,0,30,1,0,616,0
+CUST_317,43,Female,Widowed,PhD,Employed,65433,228,1705,60,11.74,Car,54309.39,4,0,0.83,93.9,1,2,14,1,6,384,1
+CUST_318,36,Female,Widowed,Bachelors,Unemployed,52519,54,6563,48,24.95,Business,40964.82,3,4,0.78,87.7,1,0,9,0,4,561,1
+CUST_319,44,Male,Single,Masters,Unemployed,51519,213,6322,36,17.7,Other,34002.54,2,0,0.66,74.87,3,2,24,1,6,501,1
+CUST_320,57,Male,Widowed,Bachelors,Retired,54904,150,16259,60,9.27,Home Improvement,21961.6,6,3,0.4,87.3,4,2,4,3,0,577,1
+CUST_321,30,Female,Single,PhD,Unemployed,55309,104,3380,36,18.9,Education,28207.59,2,4,0.51,98.71,4,1,9,2,4,808,1
+CUST_322,36,Female,Single,Masters,Unemployed,57678,54,11353,24,20.62,Home Improvement,25955.1,4,0,0.45,70.37,0,2,9,2,4,826,1
+CUST_323,44,Male,Single,Bachelors,Unemployed,55931,49,8080,48,23.38,Business,6711.72,1,1,0.12,89.34,5,2,29,2,2,603,1
+CUST_324,33,Female,Divorced,Bachelors,Unemployed,57736,94,18899,48,16.57,Business,47343.52,7,1,0.82,90.34,4,1,24,3,4,811,1
+CUST_325,51,Female,Widowed,High School,Retired,46478,45,8791,48,19.95,Education,25098.12,6,4,0.54,80.41,0,0,26,0,1,423,1
+CUST_326,50,Male,Widowed,Bachelors,Self-Employed,29035,217,-1508,36,15.3,Car,12194.7,1,2,0.42,72.69,0,0,23,2,2,522,1
+CUST_327,54,Male,Married,Masters,Unemployed,31178,226,10950,36,14.07,Business,8418.06,10,2,0.27,88.33,3,2,4,3,4,610,1
+CUST_328,45,Male,Divorced,Bachelors,Retired,57990,13,3013,24,7.77,Business,26675.4,6,3,0.46,90.37,1,1,18,2,1,327,1
+CUST_329,57,Male,Married,Bachelors,Self-Employed,45366,18,3348,36,17.62,Home Improvement,29487.9,9,4,0.65,80.23,1,2,23,3,2,825,1
+CUST_330,54,Male,Widowed,Masters,Self-Employed,60675,105,14620,12,14.39,Business,30944.25,1,3,0.51,87.68,1,2,21,3,0,847,1
+CUST_331,61,Female,Single,High School,Retired,45314,81,9555,48,21.38,Education,17219.32,8,4,0.38,79.88,4,0,18,2,0,479,1
+CUST_332,42,Female,Divorced,Bachelors,Retired,50453,42,21382,48,20.65,Business,31785.39,2,1,0.63,73.34,3,2,18,2,2,739,1
+CUST_333,52,Female,Single,PhD,Unemployed,35007,30,17390,24,6.82,Home Improvement,17853.57,1,4,0.51,93.43,3,0,3,3,6,505,1
+CUST_334,31,Male,Single,PhD,Retired,32908,236,11856,12,18.65,Debt Consolidation,28629.96,9,4,0.87,71.66,0,1,14,1,6,711,1
+CUST_335,64,Female,Married,PhD,Unemployed,54610,156,16711,24,5.14,Car,24028.4,9,0,0.44,87.63,1,0,28,0,0,652,0
+CUST_336,60,Female,Married,Masters,Self-Employed,42417,113,18841,12,8.72,Business,29691.9,6,4,0.7,80.1,1,2,14,3,5,640,1
+CUST_337,22,Female,Single,PhD,Employed,96718,212,9250,12,9.53,Education,69636.96,1,1,0.72,85.52,2,1,21,1,3,849,1
+CUST_338,57,Female,Single,PhD,Retired,64378,81,17238,48,18.91,Education,18025.84,1,1,0.28,80.29,0,0,13,2,4,394,1
+CUST_339,58,Female,Widowed,High School,Employed,42103,31,19081,60,19.59,Education,13472.96,7,2,0.32,85.43,5,2,29,2,2,499,1
+CUST_340,61,Male,Single,Masters,Employed,65982,225,17132,12,12.65,Car,32331.18,3,0,0.49,70.71,1,0,25,3,4,529,1
+CUST_341,42,Male,Widowed,High School,Retired,69651,42,7412,60,20.86,Home Improvement,23681.34,2,5,0.34,71.68,4,2,0,3,6,423,1
+CUST_342,49,Male,Married,Masters,Retired,63847,82,19823,48,22.28,Debt Consolidation,22346.45,7,0,0.35,92.83,2,1,9,1,6,303,1
+CUST_343,41,Male,Single,Masters,Employed,21460,32,13923,24,7.97,Home Improvement,19099.4,2,0,0.89,75.13,0,2,8,2,2,763,1
+CUST_344,58,Female,Widowed,PhD,Unemployed,54349,227,18967,48,10.51,Car,39131.28,4,5,0.72,79.1,3,2,12,2,3,769,1
+CUST_345,26,Female,Widowed,Bachelors,Employed,44888,89,14778,24,16.25,Home Improvement,31870.48,8,5,0.71,98.15,0,2,22,2,0,804,1
+CUST_346,30,Male,Widowed,PhD,Employed,21593,127,9803,48,8.85,Car,14251.38,7,4,0.66,93.33,1,1,24,1,6,351,1
+CUST_347,40,Male,Single,PhD,Employed,84372,27,18959,60,6.09,Education,67497.6,1,3,0.8,75.87,3,0,16,0,1,809,0
+CUST_348,61,Male,Single,Bachelors,Self-Employed,76282,110,21217,36,24.48,Other,25173.06,10,0,0.33,88.63,0,2,12,2,5,497,1
+CUST_349,25,Male,Widowed,Masters,Employed,58837,235,6836,48,20.9,Education,28830.13,6,3,0.49,75.3,4,1,5,2,0,500,1
+CUST_350,52,Male,Widowed,PhD,Retired,63230,204,20684,36,19.67,Education,27188.9,6,4,0.43,95.29,3,0,5,2,4,676,0
+CUST_351,51,Male,Divorced,High School,Self-Employed,65585,154,20583,24,22.99,Education,39351.0,5,4,0.6,85.47,4,1,11,0,2,446,1
+CUST_352,49,Male,Married,PhD,Self-Employed,65478,93,12567,12,7.09,Car,30119.88,5,4,0.46,86.72,1,1,6,2,0,714,1
+CUST_353,62,Male,Divorced,Masters,Employed,34595,204,10661,48,22.84,Home Improvement,24216.5,8,1,0.7,97.57,4,1,23,0,1,414,1
+CUST_354,63,Male,Single,Bachelors,Self-Employed,43876,142,17951,36,8.0,Other,23254.28,2,2,0.53,73.28,5,2,2,2,2,728,1
+CUST_355,55,Female,Married,High School,Self-Employed,54153,126,18531,48,19.42,Business,31950.27,2,1,0.59,96.75,4,1,23,0,2,545,1
+CUST_356,64,Female,Widowed,Masters,Unemployed,42297,117,11865,36,9.2,Education,34683.54,9,1,0.82,95.53,2,1,22,0,5,535,1
+CUST_357,43,Female,Divorced,PhD,Employed,77111,169,10822,36,8.1,Home Improvement,50893.26,6,4,0.66,73.85,5,2,16,2,0,790,1
+CUST_358,44,Female,Married,High School,Employed,51287,75,19916,24,12.73,Car,28720.72,3,1,0.56,80.54,5,2,21,1,2,626,1
+CUST_359,28,Male,Divorced,PhD,Self-Employed,53730,125,18731,24,17.86,Home Improvement,26327.7,10,1,0.49,89.6,3,1,6,0,3,738,1
+CUST_360,42,Male,Single,PhD,Self-Employed,73801,222,36777,36,5.96,Debt Consolidation,16974.23,2,5,0.23,79.33,1,1,22,0,1,354,1
+CUST_361,26,Female,Married,PhD,Retired,40856,22,23872,48,11.47,Car,13482.48,2,3,0.33,70.65,3,0,26,0,6,447,1
+CUST_362,64,Female,Single,High School,Self-Employed,77345,23,12995,36,13.46,Car,12375.2,3,5,0.16,99.51,5,0,22,3,1,749,0
+CUST_363,54,Female,Married,High School,Employed,44873,75,13877,48,15.71,Debt Consolidation,37693.32,3,4,0.84,86.47,3,2,3,0,6,719,1
+CUST_364,41,Male,Widowed,PhD,Employed,33043,220,22629,36,12.94,Other,8591.18,5,3,0.26,78.97,1,1,13,1,4,809,1
+CUST_365,49,Male,Divorced,Bachelors,Employed,45199,112,6380,24,11.93,Business,20339.55,9,1,0.45,79.68,3,0,6,1,3,623,0
+CUST_366,38,Female,Married,High School,Unemployed,52172,33,14788,48,5.14,Education,13564.72,7,3,0.26,89.04,0,2,13,3,0,640,1
+CUST_367,62,Male,Single,PhD,Self-Employed,41481,238,25034,36,21.51,Other,33184.8,5,0,0.8,97.91,5,0,5,1,5,369,1
+CUST_368,32,Male,Married,High School,Self-Employed,48794,13,7498,12,14.31,Debt Consolidation,8294.98,6,3,0.17,86.14,3,2,18,3,5,823,1
+CUST_369,50,Female,Single,Masters,Self-Employed,57877,145,10428,36,13.46,Car,27780.96,7,3,0.48,79.4,0,0,24,2,2,464,1
+CUST_370,25,Female,Widowed,PhD,Retired,41780,134,12911,12,15.44,Home Improvement,37602.0,10,4,0.9,85.34,5,1,12,0,5,412,1
+CUST_371,31,Female,Single,Bachelors,Retired,33177,226,18743,24,24.47,Debt Consolidation,9621.33,5,2,0.29,76.59,1,0,9,2,5,687,0
+CUST_372,35,Male,Widowed,Bachelors,Unemployed,77005,141,18593,24,8.23,Car,52363.4,2,2,0.68,70.44,2,2,27,1,0,724,1
+CUST_373,62,Female,Married,High School,Employed,32476,138,24241,12,7.72,Car,16887.52,9,4,0.52,71.21,1,1,15,3,1,653,1
+CUST_374,48,Male,Married,PhD,Employed,53532,183,8041,48,24.44,Education,28371.96,7,1,0.53,77.99,5,2,28,3,3,825,1
+CUST_375,62,Female,Widowed,Bachelors,Retired,53995,10,38145,48,19.62,Home Improvement,8639.2,9,1,0.16,85.7,5,0,18,1,3,554,1
+CUST_376,45,Male,Single,PhD,Retired,59344,79,-95,12,24.65,Education,27298.24,5,0,0.46,95.15,1,2,3,3,6,366,1
+CUST_377,52,Female,Single,Masters,Unemployed,34353,118,14032,24,22.86,Education,15802.38,8,5,0.46,81.74,5,0,18,0,2,331,1
+CUST_378,50,Female,Divorced,High School,Retired,48251,72,8785,48,11.07,Car,42460.88,1,5,0.88,99.64,4,1,18,0,1,622,1
+CUST_379,55,Male,Widowed,Masters,Unemployed,69349,121,26899,24,5.56,Education,19417.72,1,1,0.28,91.27,1,2,18,2,5,350,1
+CUST_380,59,Male,Divorced,Bachelors,Self-Employed,61367,205,21588,24,12.4,Business,44797.91,4,2,0.73,92.19,0,1,17,2,2,526,1
+CUST_381,53,Female,Single,Masters,Self-Employed,54028,233,10324,24,6.41,Education,27014.0,10,4,0.5,99.71,3,0,0,3,6,672,0
+CUST_382,63,Male,Widowed,High School,Employed,28326,58,13430,60,12.47,Business,15296.04,6,5,0.54,94.25,2,1,22,1,5,466,1
+CUST_383,60,Male,Widowed,Bachelors,Retired,41082,31,25165,24,6.4,Home Improvement,4929.84,1,1,0.12,95.93,3,1,26,1,0,563,1
+CUST_384,63,Male,Divorced,Masters,Self-Employed,27769,110,9039,48,19.65,Business,11940.67,1,0,0.43,98.22,5,2,23,1,6,383,1
+CUST_385,60,Female,Divorced,PhD,Retired,47721,42,6515,60,5.81,Car,6203.73,10,0,0.13,85.93,4,2,15,3,1,368,1
+CUST_386,24,Male,Divorced,PhD,Employed,63571,80,30905,12,15.08,Home Improvement,48949.67,5,5,0.77,86.03,1,2,18,0,0,342,1
+CUST_387,56,Female,Single,Bachelors,Employed,60619,154,-5886,60,7.4,Debt Consolidation,16973.32,7,3,0.28,97.99,5,0,7,2,4,705,0
+CUST_388,30,Male,Married,Masters,Retired,68344,139,30721,24,16.53,Other,47840.8,1,0,0.7,97.61,5,2,7,0,1,655,1
+CUST_389,57,Female,Divorced,Masters,Self-Employed,60983,146,25195,48,21.61,Education,15245.75,8,5,0.25,78.93,3,2,23,0,6,457,1
+CUST_390,29,Female,Single,PhD,Unemployed,49222,23,6395,12,15.93,Car,18704.36,3,1,0.38,77.95,1,0,19,2,6,786,0
+CUST_391,31,Female,Married,Bachelors,Employed,65616,171,6227,12,10.96,Other,46587.36,9,3,0.71,77.84,0,0,10,3,4,375,1
+CUST_392,63,Male,Single,PhD,Retired,43118,117,18461,24,21.56,Other,23283.72,4,2,0.54,77.12,0,0,9,1,2,789,0
+CUST_393,38,Male,Married,High School,Retired,52171,39,27833,24,14.84,Debt Consolidation,26085.5,6,5,0.5,96.98,1,0,17,2,3,537,1
+CUST_394,49,Male,Divorced,Masters,Unemployed,40428,7,24154,12,21.84,Home Improvement,24661.08,5,3,0.61,82.97,4,2,13,2,1,365,1
+CUST_395,23,Female,Widowed,Bachelors,Employed,43141,168,25651,48,15.98,Home Improvement,16824.99,8,0,0.39,70.81,1,1,28,0,5,711,1
+CUST_396,39,Female,Single,Bachelors,Unemployed,55130,194,12408,36,10.59,Business,39142.3,1,3,0.71,71.43,2,2,1,0,6,787,1
+CUST_397,65,Male,Married,High School,Self-Employed,42135,48,7853,24,18.07,Education,12640.5,1,0,0.3,90.5,3,2,18,0,0,724,1
+CUST_398,34,Female,Divorced,PhD,Unemployed,46045,28,17370,60,20.34,Education,5985.85,8,0,0.13,98.81,1,2,21,3,5,649,1
+CUST_399,48,Male,Divorced,Bachelors,Employed,46389,46,16103,24,20.43,Education,39894.54,1,2,0.86,70.5,5,1,11,1,6,474,1
+CUST_400,56,Female,Single,PhD,Unemployed,43666,109,20193,12,24.67,Car,16593.08,10,5,0.38,84.34,4,2,14,2,0,574,1
+CUST_401,47,Female,Divorced,PhD,Employed,63062,228,9429,60,8.86,Car,54863.94,6,0,0.87,79.82,5,1,16,0,3,839,1
+CUST_402,57,Female,Divorced,High School,Retired,14462,205,18157,36,18.84,Education,11714.22,1,4,0.81,74.85,0,0,19,0,0,546,1
+CUST_403,33,Male,Divorced,PhD,Retired,71907,180,23006,36,21.67,Other,15100.47,8,0,0.21,72.88,4,1,18,0,6,573,1
+CUST_404,61,Female,Married,Masters,Unemployed,62842,179,8549,60,16.69,Car,42104.14,5,1,0.67,98.88,0,1,12,0,4,838,1
+CUST_405,49,Female,Divorced,PhD,Employed,42991,40,14326,36,20.1,Business,17626.31,1,5,0.41,74.8,2,1,22,1,2,527,1
+CUST_406,22,Female,Single,Bachelors,Employed,72256,136,21147,12,14.59,Other,15173.76,9,3,0.21,78.82,3,0,12,0,2,646,0
+CUST_407,63,Female,Divorced,PhD,Retired,27291,229,20770,12,15.6,Other,18557.88,9,0,0.68,84.42,3,1,18,0,5,486,1
+CUST_408,45,Male,Single,High School,Employed,56638,83,22083,48,8.88,Business,14159.5,1,2,0.25,84.51,3,1,23,1,1,637,1
+CUST_409,33,Female,Divorced,Bachelors,Self-Employed,63564,205,22009,60,11.74,Debt Consolidation,48308.64,10,4,0.76,88.3,2,2,5,0,4,813,1
+CUST_410,46,Male,Widowed,High School,Retired,28970,139,20688,48,18.18,Other,6083.7,5,0,0.21,86.09,0,1,2,1,3,424,1
+CUST_411,45,Female,Widowed,Masters,Retired,59122,149,17553,12,22.22,Other,46115.16,10,2,0.78,86.3,3,2,27,1,4,668,1
+CUST_412,52,Female,Single,High School,Unemployed,51903,137,26763,60,10.46,Business,41522.4,5,0,0.8,74.31,5,1,26,1,4,645,1
+CUST_413,64,Male,Married,Masters,Unemployed,45201,143,27750,48,21.73,Education,28024.62,7,5,0.62,83.7,1,0,22,2,6,327,1
+CUST_414,35,Male,Married,Bachelors,Employed,64261,107,9885,48,14.1,Debt Consolidation,24419.18,5,4,0.38,91.68,3,0,16,2,0,803,0
+CUST_415,39,Male,Married,Masters,Employed,30073,112,19563,48,9.43,Other,13833.58,8,3,0.46,82.09,4,0,3,2,6,529,1
+CUST_416,37,Male,Single,Bachelors,Self-Employed,30852,139,6138,36,9.71,Car,20362.32,2,5,0.66,97.59,3,0,10,1,5,339,1
+CUST_417,27,Female,Divorced,PhD,Retired,68250,130,4230,60,13.49,Education,45045.0,6,1,0.66,97.06,2,0,21,1,6,536,1
+CUST_418,21,Male,Married,PhD,Employed,49699,176,7672,48,6.58,Home Improvement,20873.58,7,4,0.42,88.35,4,0,1,3,4,569,1
+CUST_419,42,Female,Divorced,High School,Employed,44631,178,17240,24,10.65,Education,14281.92,9,2,0.32,96.59,0,2,3,0,2,804,1
+CUST_420,51,Female,Single,PhD,Self-Employed,42705,19,15218,24,15.01,Business,32882.85,2,0,0.77,95.61,3,0,10,2,3,755,0
+CUST_421,28,Female,Widowed,High School,Self-Employed,49856,42,15222,36,23.09,Debt Consolidation,6979.84,1,3,0.14,89.48,2,1,10,2,0,521,1
+CUST_422,57,Male,Single,PhD,Unemployed,22001,218,16166,48,15.71,Business,14300.65,5,2,0.65,86.29,1,0,3,2,1,446,1
+CUST_423,42,Male,Divorced,Masters,Employed,64679,159,32155,12,19.77,Business,32339.5,5,2,0.5,83.09,4,1,28,1,3,584,1
+CUST_424,61,Female,Divorced,Masters,Employed,55204,47,19610,36,6.87,Debt Consolidation,36986.68,2,5,0.67,78.69,0,1,14,2,5,526,1
+CUST_425,53,Female,Widowed,PhD,Employed,46757,37,5676,24,7.43,Other,37405.6,8,2,0.8,93.41,1,2,15,2,3,408,1
+CUST_426,59,Male,Widowed,PhD,Unemployed,61075,99,21991,48,23.56,Car,40309.5,9,2,0.66,73.04,0,1,24,3,2,665,1
+CUST_427,43,Male,Single,High School,Retired,36852,87,14548,48,15.45,Education,4790.76,8,0,0.13,93.22,4,0,8,1,0,435,1
+CUST_428,51,Female,Divorced,Bachelors,Retired,77231,62,26494,36,21.21,Other,17763.13,10,5,0.23,87.94,5,2,7,3,1,336,1
+CUST_429,22,Male,Married,High School,Unemployed,45348,132,6326,60,12.65,Home Improvement,39452.76,6,5,0.87,86.52,5,1,29,3,6,606,1
+CUST_430,45,Male,Married,High School,Retired,50922,111,15170,60,11.33,Debt Consolidation,17822.7,7,3,0.35,71.98,4,2,30,3,5,301,1
+CUST_431,44,Male,Divorced,PhD,Employed,60415,152,20978,36,24.05,Education,47123.7,8,2,0.78,99.53,2,2,20,1,4,528,1
+CUST_432,42,Male,Divorced,PhD,Retired,52452,223,168,36,16.71,Other,41437.08,8,4,0.79,77.68,2,0,14,0,1,463,1
+CUST_433,25,Female,Divorced,Bachelors,Retired,38007,200,17708,60,6.92,Home Improvement,9881.82,4,1,0.26,81.11,1,2,20,2,5,537,1
+CUST_434,32,Male,Single,Masters,Self-Employed,53682,180,-4113,48,16.64,Debt Consolidation,48313.8,8,2,0.9,92.73,5,0,11,1,0,337,1
+CUST_435,22,Male,Single,High School,Employed,58433,106,22921,12,14.95,Education,6427.63,4,0,0.11,99.54,0,0,20,1,5,726,0
+CUST_436,37,Male,Single,Masters,Retired,17901,50,12565,12,8.12,Education,3938.22,3,3,0.22,88.27,0,0,17,0,3,711,1
+CUST_437,58,Female,Single,PhD,Self-Employed,49058,43,13727,24,16.25,Debt Consolidation,24529.0,9,2,0.5,86.24,3,0,12,0,0,611,0
+CUST_438,60,Male,Divorced,Masters,Unemployed,62272,185,7295,36,15.4,Home Improvement,54799.36,8,4,0.88,90.5,0,0,19,1,2,579,1
+CUST_439,42,Female,Married,Bachelors,Self-Employed,30751,19,4465,48,9.05,Home Improvement,24908.31,4,3,0.81,90.7,1,2,28,0,4,751,1
+CUST_440,28,Male,Widowed,PhD,Unemployed,28006,120,-1707,36,22.18,Car,3080.66,4,3,0.11,93.91,0,1,11,2,4,722,1
+CUST_441,64,Female,Single,PhD,Unemployed,45473,171,22108,48,8.17,Business,15006.09,5,0,0.33,93.58,5,0,8,0,4,671,0
+CUST_442,28,Male,Single,PhD,Employed,66395,89,14470,24,10.05,Other,11951.1,3,3,0.18,96.95,3,1,23,1,2,708,1
+CUST_443,21,Male,Married,PhD,Retired,49154,7,19183,36,9.09,Car,14254.66,3,3,0.29,94.51,3,2,22,3,1,467,1
+CUST_444,23,Male,Widowed,High School,Self-Employed,43452,236,28618,60,7.81,Business,29112.84,6,3,0.67,99.8,2,2,24,0,5,761,1
+CUST_445,21,Male,Married,Masters,Retired,37463,7,19346,24,24.93,Education,13112.05,10,4,0.35,83.61,2,0,26,1,2,841,0
+CUST_446,53,Female,Single,Bachelors,Employed,44416,30,23120,24,6.28,Other,22208.0,8,5,0.5,96.41,0,2,6,0,1,841,1
+CUST_447,42,Female,Divorced,Bachelors,Retired,62614,233,17178,48,24.9,Debt Consolidation,8765.96,9,2,0.14,76.5,4,2,8,2,6,673,1
+CUST_448,25,Female,Widowed,Masters,Self-Employed,74861,73,24821,12,8.82,Business,63631.85,9,5,0.85,71.37,1,2,13,3,0,846,1
+CUST_449,27,Male,Divorced,PhD,Employed,35240,93,18684,12,12.76,Home Improvement,19382.0,2,4,0.55,82.86,2,2,15,2,1,744,1
+CUST_450,39,Male,Divorced,Bachelors,Self-Employed,49161,52,27195,36,6.21,Home Improvement,24580.5,1,3,0.5,93.81,0,0,12,1,5,449,1
+CUST_451,29,Male,Single,Bachelors,Self-Employed,25900,59,12140,24,7.21,Business,10101.0,5,0,0.39,71.82,3,2,7,0,5,850,1
+CUST_452,57,Male,Divorced,Masters,Employed,55165,32,13865,24,9.43,Business,20411.05,2,0,0.37,75.17,4,0,18,3,5,826,0
+CUST_453,60,Male,Married,Masters,Self-Employed,71966,143,4262,36,19.61,Car,12234.22,3,1,0.17,75.9,1,0,26,0,1,424,1
+CUST_454,37,Female,Single,Masters,Unemployed,43750,139,26276,24,6.49,Home Improvement,21437.5,2,0,0.49,89.45,5,1,26,3,0,499,1
+CUST_455,29,Female,Married,Bachelors,Employed,71691,127,31113,36,19.9,Education,16488.93,4,5,0.23,99.4,0,2,22,3,4,352,1
+CUST_456,21,Male,Married,PhD,Unemployed,43522,102,8898,12,14.09,Education,36558.48,8,0,0.84,76.23,1,1,13,1,5,464,1
+CUST_457,31,Male,Divorced,High School,Unemployed,52468,68,-158,36,24.18,Education,28332.72,8,3,0.54,71.66,4,2,7,3,3,374,1
+CUST_458,61,Male,Divorced,High School,Unemployed,59603,203,27612,48,23.66,Education,32185.62,4,3,0.54,91.54,4,1,21,2,3,361,1
+CUST_459,30,Male,Single,PhD,Retired,31315,22,5697,48,8.29,Other,7828.75,5,0,0.25,95.83,0,1,8,0,3,624,1
+CUST_460,55,Male,Widowed,PhD,Unemployed,56070,230,11837,36,11.68,Debt Consolidation,17942.4,2,5,0.32,98.1,3,0,29,3,6,326,1
+CUST_461,37,Female,Divorced,PhD,Retired,11642,70,17181,60,16.53,Education,1280.62,10,2,0.11,86.26,1,1,19,1,0,477,1
+CUST_462,45,Male,Single,Masters,Unemployed,38117,130,21780,60,20.33,Home Improvement,30112.43,4,4,0.79,94.39,4,2,11,3,0,599,1
+CUST_463,44,Female,Divorced,Masters,Retired,16504,41,-684,60,17.51,Education,14688.56,6,5,0.89,88.81,4,0,7,1,5,668,1
+CUST_464,44,Male,Widowed,High School,Unemployed,37580,159,26268,24,9.93,Home Improvement,7140.2,1,2,0.19,89.12,3,2,7,3,4,737,1
+CUST_465,28,Female,Married,Masters,Unemployed,37879,91,13665,48,20.32,Home Improvement,20075.87,7,4,0.53,82.65,4,0,28,3,4,401,1
+CUST_466,21,Male,Single,Bachelors,Retired,54050,119,17384,12,21.75,Home Improvement,22160.5,6,4,0.41,98.48,1,0,8,2,5,764,0
+CUST_467,55,Female,Widowed,High School,Unemployed,51964,133,20428,60,6.4,Home Improvement,34815.88,1,4,0.67,88.66,4,2,11,0,1,493,1
+CUST_468,49,Female,Single,Masters,Employed,68744,60,7048,48,6.36,Car,30247.36,5,4,0.44,92.91,5,2,10,0,6,414,1
+CUST_469,31,Female,Married,Bachelors,Employed,49726,205,16024,12,12.33,Debt Consolidation,27349.3,1,5,0.55,74.79,4,1,0,1,3,365,1
+CUST_470,32,Female,Widowed,Masters,Retired,39649,111,10766,12,17.69,Debt Consolidation,27754.3,9,4,0.7,86.6,1,1,13,3,1,467,1
+CUST_471,29,Female,Married,High School,Employed,46807,52,10799,48,9.1,Business,29020.34,2,3,0.62,85.3,4,2,1,1,5,753,1
+CUST_472,33,Female,Married,High School,Retired,61589,125,18847,48,21.1,Business,25867.38,2,2,0.42,97.52,5,1,7,3,2,410,1
+CUST_473,49,Female,Divorced,PhD,Unemployed,52204,55,2088,36,8.69,Debt Consolidation,31844.44,8,0,0.61,73.0,2,1,4,3,0,349,1
+CUST_474,43,Male,Widowed,Masters,Employed,51059,178,10417,12,18.31,Other,33188.35,2,2,0.65,75.13,3,0,6,3,5,617,0
+CUST_475,58,Female,Widowed,Bachelors,Unemployed,39394,201,14150,12,16.46,Education,14181.84,3,1,0.36,87.46,5,0,23,1,6,535,1
+CUST_476,49,Female,Married,Masters,Retired,53176,161,21693,36,12.02,Car,39350.24,10,3,0.74,86.41,0,2,2,2,6,441,1
+CUST_477,49,Female,Married,PhD,Unemployed,55646,136,3560,60,11.62,Home Improvement,26710.08,3,0,0.48,81.95,0,0,7,0,4,564,1
+CUST_478,33,Female,Married,Masters,Retired,60022,147,4464,60,17.5,Education,15005.5,9,1,0.25,80.76,4,0,15,1,4,826,0
+CUST_479,33,Male,Divorced,Masters,Self-Employed,79785,169,13032,36,24.56,Education,67817.25,4,5,0.85,97.71,4,2,0,0,4,794,1
+CUST_480,45,Female,Widowed,Masters,Unemployed,70675,166,11209,24,13.01,Business,21909.25,1,0,0.31,96.65,2,1,15,2,3,750,1
+CUST_481,49,Male,Divorced,High School,Self-Employed,71848,97,5779,60,10.74,Education,61070.8,1,0,0.85,77.65,1,0,15,0,4,697,0
+CUST_482,22,Female,Widowed,PhD,Employed,72651,219,17569,48,9.14,Education,14530.2,3,0,0.2,79.84,3,1,8,1,6,630,1
+CUST_483,47,Male,Married,PhD,Retired,57840,154,714,24,18.6,Business,7519.2,3,4,0.13,75.1,4,0,24,0,0,363,1
+CUST_484,21,Male,Married,Bachelors,Retired,74727,170,15147,12,24.11,Business,8219.97,10,5,0.11,98.02,0,2,6,3,1,419,1
+CUST_485,61,Male,Married,Masters,Self-Employed,39054,109,24087,12,18.83,Education,8982.42,1,5,0.23,92.18,5,1,1,3,2,368,1
+CUST_486,46,Female,Widowed,PhD,Retired,44277,20,19924,36,20.73,Debt Consolidation,28337.28,9,1,0.64,97.49,2,1,23,0,0,453,1
+CUST_487,58,Female,Single,High School,Employed,60859,86,28656,48,9.78,Home Improvement,38949.76,3,5,0.64,81.71,3,1,28,2,1,356,1
+CUST_488,31,Male,Divorced,Bachelors,Employed,56715,38,11336,12,23.6,Education,39700.5,1,3,0.7,89.33,0,0,7,3,4,681,0
+CUST_489,62,Male,Single,Masters,Employed,69175,71,15630,60,6.72,Car,12451.5,4,5,0.18,95.82,1,0,11,2,5,304,1
+CUST_490,29,Male,Single,High School,Unemployed,101093,234,21333,12,24.97,Debt Consolidation,60655.8,3,1,0.6,97.15,0,1,26,3,2,380,1
+CUST_491,28,Female,Divorced,Masters,Unemployed,50427,236,1847,60,5.0,Debt Consolidation,31264.74,3,1,0.62,90.71,1,1,6,3,2,489,1
+CUST_492,61,Female,Widowed,Masters,Employed,54796,137,1639,24,15.09,Business,13699.0,2,3,0.25,94.29,1,1,3,1,4,346,1
+CUST_493,56,Female,Widowed,Bachelors,Employed,37687,197,9589,36,11.49,Business,24873.42,6,0,0.66,79.72,2,1,8,1,2,646,1
+CUST_494,54,Female,Widowed,Masters,Self-Employed,44471,149,15489,36,5.21,Debt Consolidation,17343.69,4,4,0.39,93.41,0,0,16,2,1,313,1
+CUST_495,65,Female,Single,Masters,Self-Employed,48007,56,5521,12,15.22,Home Improvement,9121.33,5,5,0.19,85.19,1,1,9,2,2,544,1
+CUST_496,45,Female,Single,PhD,Employed,36671,233,15457,24,14.45,Business,29703.51,2,2,0.81,86.13,0,1,13,1,4,545,1
+CUST_497,45,Male,Divorced,Bachelors,Employed,47809,151,12612,60,8.98,Car,16733.15,4,0,0.35,79.65,3,2,12,2,5,696,1
+CUST_498,21,Male,Widowed,PhD,Employed,47680,164,21088,24,19.33,Business,20979.2,1,3,0.44,77.7,5,2,3,0,5,411,1
+CUST_499,38,Male,Widowed,Bachelors,Unemployed,77593,23,25712,24,8.94,Debt Consolidation,20950.11,3,0,0.27,72.56,3,0,18,0,3,823,0
+CUST_500,40,Female,Widowed,Masters,Self-Employed,32362,157,15105,60,12.96,Car,26860.46,4,3,0.83,84.27,2,1,23,0,3,774,1
+CUST_501,39,Female,Married,Masters,Unemployed,17686,138,15412,12,21.87,Business,10081.02,7,1,0.57,76.09,2,1,21,3,5,670,1
+CUST_502,39,Male,Widowed,PhD,Unemployed,65385,22,12806,24,11.26,Other,11115.45,3,1,0.17,86.13,1,2,22,1,2,762,1
+CUST_503,22,Male,Married,High School,Employed,39817,65,20889,24,7.89,Car,27871.9,4,1,0.7,76.49,0,0,23,2,6,367,1
+CUST_504,58,Female,Single,PhD,Self-Employed,58693,15,12885,12,7.22,Education,25824.92,2,5,0.44,99.63,1,1,12,2,1,747,1
+CUST_505,34,Female,Single,PhD,Employed,43893,186,18431,24,21.42,Car,17118.27,6,0,0.39,86.79,5,0,21,1,3,437,1
+CUST_506,39,Female,Married,PhD,Unemployed,20541,99,1920,60,14.82,Home Improvement,13762.47,3,3,0.67,99.23,5,2,15,1,6,512,1
+CUST_507,29,Female,Widowed,Bachelors,Unemployed,91959,158,-7204,24,12.05,Other,71728.02,2,3,0.78,92.59,3,1,21,3,2,339,1
+CUST_508,59,Female,Married,Bachelors,Retired,68244,73,13322,60,15.53,Education,42993.72,8,0,0.63,80.59,2,0,23,2,3,692,0
+CUST_509,64,Female,Divorced,Bachelors,Employed,61379,218,7213,60,11.71,Home Improvement,30689.5,8,2,0.5,85.35,0,0,22,1,4,781,0
+CUST_510,26,Male,Married,PhD,Self-Employed,76530,55,12831,60,24.68,Debt Consolidation,14540.7,2,5,0.19,87.66,5,0,25,0,5,838,0
+CUST_511,37,Female,Single,Bachelors,Employed,75153,94,10855,12,21.97,Other,30061.2,1,5,0.4,76.85,5,2,0,2,4,556,1
+CUST_512,57,Female,Married,Bachelors,Employed,72770,174,20875,36,18.35,Other,30563.4,3,1,0.42,80.71,2,2,5,1,1,829,1
+CUST_513,43,Female,Married,Masters,Retired,61902,32,-2897,60,11.71,Other,15475.5,5,2,0.25,93.5,4,0,15,1,6,704,0
+CUST_514,32,Female,Widowed,Masters,Retired,85268,11,29816,48,6.79,Home Improvement,53718.84,9,0,0.63,76.35,1,1,23,1,1,384,1
+CUST_515,65,Female,Widowed,Masters,Self-Employed,51735,171,15937,24,6.5,Car,9312.3,1,0,0.18,83.29,4,2,23,3,6,311,1
+CUST_516,35,Male,Divorced,High School,Unemployed,44838,240,3071,60,15.69,Debt Consolidation,15693.3,9,5,0.35,72.94,4,0,23,3,3,682,0
+CUST_517,46,Female,Married,Masters,Unemployed,53514,220,21445,12,13.09,Debt Consolidation,22475.88,9,0,0.42,92.39,1,1,24,1,5,497,1
+CUST_518,31,Female,Widowed,Bachelors,Unemployed,51764,183,27475,48,6.2,Car,7246.96,7,5,0.14,86.48,4,1,6,0,5,368,1
+CUST_519,44,Male,Married,High School,Retired,47078,202,10329,36,19.74,Other,38133.18,9,2,0.81,97.14,3,2,18,2,4,797,1
+CUST_520,35,Female,Married,PhD,Employed,41552,210,16172,48,15.28,Car,27424.32,8,0,0.66,73.53,2,0,5,1,1,372,1
+CUST_521,56,Female,Widowed,High School,Self-Employed,65176,137,15105,60,19.49,Home Improvement,30632.72,3,2,0.47,97.74,3,0,13,3,5,578,1
+CUST_522,29,Male,Single,PhD,Employed,15648,84,24525,60,13.34,Car,3286.08,8,0,0.21,79.81,0,0,16,2,5,596,1
+CUST_523,51,Female,Single,Masters,Employed,41267,81,28151,24,24.93,Car,15681.46,10,4,0.38,89.84,3,0,29,2,1,634,0
+CUST_524,58,Male,Married,High School,Self-Employed,36047,131,22179,36,22.4,Debt Consolidation,5046.58,1,3,0.14,70.94,0,2,16,0,4,693,1
+CUST_525,41,Female,Widowed,High School,Unemployed,41311,187,17297,60,11.34,Home Improvement,24373.49,8,4,0.59,76.64,1,0,24,2,1,541,1
+CUST_526,23,Male,Married,PhD,Self-Employed,42866,99,7931,36,19.85,Car,6429.9,7,3,0.15,88.98,2,1,5,3,1,450,1
+CUST_527,55,Male,Widowed,High School,Self-Employed,44702,189,13129,36,5.6,Business,6705.3,6,5,0.15,91.98,4,0,7,1,2,481,1
+CUST_528,55,Female,Married,Bachelors,Retired,16829,201,10715,12,7.44,Car,4712.12,6,0,0.28,99.06,4,2,10,0,0,770,1
+CUST_529,22,Female,Divorced,Masters,Retired,35908,230,9059,60,16.59,Debt Consolidation,6104.36,4,1,0.17,89.75,2,1,18,2,0,348,1
+CUST_530,62,Male,Single,High School,Retired,50683,240,13776,36,22.86,Business,35984.93,4,1,0.71,99.77,3,1,16,2,5,465,1
+CUST_531,32,Male,Single,High School,Employed,43365,54,3881,24,9.03,Home Improvement,16045.05,10,1,0.37,81.69,3,1,4,1,6,432,1
+CUST_532,23,Male,Widowed,High School,Employed,60294,36,21531,60,11.22,Home Improvement,27735.24,1,2,0.46,94.97,2,2,14,3,5,474,1
+CUST_533,36,Male,Divorced,Masters,Unemployed,48469,126,11717,36,14.46,Car,5331.59,2,5,0.11,95.23,2,2,16,1,4,737,1
+CUST_534,31,Male,Married,High School,Employed,31509,157,25661,36,24.48,Other,8822.52,4,5,0.28,89.53,3,2,12,3,1,483,1
+CUST_535,23,Female,Married,Bachelors,Retired,51000,98,6800,12,6.31,Debt Consolidation,26010.0,4,3,0.51,72.19,3,1,13,2,2,821,1
+CUST_536,41,Male,Widowed,Bachelors,Retired,83915,9,18646,60,23.5,Car,50349.0,10,1,0.6,98.59,0,0,15,2,2,546,1
+CUST_537,39,Male,Divorced,Masters,Self-Employed,35302,38,11376,24,12.94,Business,22593.28,9,3,0.64,75.78,3,2,18,2,4,414,1
+CUST_538,59,Male,Divorced,Masters,Unemployed,76221,56,16897,24,13.78,Other,28963.98,10,5,0.38,89.05,1,2,10,0,6,679,1
+CUST_539,50,Male,Married,Masters,Retired,66435,46,20911,36,14.46,Business,17937.45,1,3,0.27,76.31,2,2,18,3,3,705,1
+CUST_540,59,Female,Single,PhD,Employed,43924,125,16504,24,16.86,Home Improvement,35578.44,9,3,0.81,98.14,0,0,1,0,1,549,1
+CUST_541,55,Male,Widowed,PhD,Retired,42310,38,11833,60,12.94,Car,19462.6,7,4,0.46,71.14,5,2,25,2,5,698,1
+CUST_542,38,Male,Widowed,Masters,Self-Employed,58725,199,1927,60,6.78,Education,21141.0,10,5,0.36,89.26,3,0,13,0,4,400,1
+CUST_543,54,Female,Widowed,PhD,Self-Employed,57846,58,24829,24,16.34,Other,40492.2,10,5,0.7,76.84,1,0,23,1,2,723,0
+CUST_544,31,Male,Widowed,Masters,Retired,62517,182,-383,48,6.13,Home Improvement,52514.28,10,3,0.84,97.67,0,1,23,2,6,380,1
+CUST_545,61,Male,Divorced,High School,Self-Employed,33012,174,-880,60,17.6,Other,19807.2,4,3,0.6,71.43,0,0,17,0,3,415,1
+CUST_546,28,Female,Divorced,Bachelors,Employed,59635,228,23600,12,8.01,Debt Consolidation,44726.25,3,4,0.75,73.85,5,0,24,1,3,554,1
+CUST_547,45,Male,Married,Bachelors,Unemployed,67180,98,14148,48,22.22,Car,47026.0,10,0,0.7,80.72,5,1,24,3,5,575,1
+CUST_548,24,Female,Single,Masters,Self-Employed,75643,194,12947,24,5.07,Business,61270.83,10,1,0.81,83.19,5,2,24,2,1,511,1
+CUST_549,26,Male,Widowed,Bachelors,Self-Employed,58880,157,17582,48,18.92,Home Improvement,25907.2,2,4,0.44,89.97,2,0,14,1,1,747,0
+CUST_550,49,Male,Single,Masters,Unemployed,47381,157,8208,12,16.32,Other,4738.1,9,2,0.1,77.22,2,2,22,0,3,691,1
+CUST_551,23,Male,Widowed,High School,Unemployed,59896,134,15698,36,15.35,Home Improvement,38932.4,6,2,0.65,98.26,3,2,19,2,0,694,1
+CUST_552,57,Female,Divorced,PhD,Self-Employed,36196,124,4608,60,9.24,Education,30766.6,3,5,0.85,72.84,0,1,17,3,4,672,1
+CUST_553,55,Female,Married,Bachelors,Employed,40906,112,17531,24,15.44,Business,31906.68,9,1,0.78,70.39,3,2,20,3,5,627,1
+CUST_554,54,Female,Married,Masters,Self-Employed,63503,79,9614,48,21.96,Home Improvement,20955.99,8,1,0.33,74.96,4,1,18,2,2,301,1
+CUST_555,62,Male,Widowed,Bachelors,Unemployed,33591,36,1133,36,8.68,Other,10077.3,1,5,0.3,98.21,3,1,22,0,2,360,1
+CUST_556,30,Male,Married,High School,Retired,41073,160,11011,24,23.9,Other,11500.44,8,1,0.28,78.05,2,0,26,0,4,461,1
+CUST_557,43,Female,Widowed,Bachelors,Self-Employed,27608,148,4069,36,10.4,Home Improvement,10767.12,9,2,0.39,75.46,3,0,17,3,2,426,1
+CUST_558,46,Female,Divorced,Bachelors,Employed,59547,217,13220,36,10.58,Car,31559.91,5,4,0.53,87.83,0,0,19,1,2,312,1
+CUST_559,43,Male,Married,PhD,Self-Employed,44823,221,14768,12,16.64,Other,38996.01,4,4,0.87,72.2,1,2,1,1,4,304,1
+CUST_560,21,Male,Divorced,Bachelors,Self-Employed,28644,59,25248,12,12.49,Debt Consolidation,21769.44,9,5,0.76,93.66,0,2,18,0,1,510,1
+CUST_561,37,Male,Married,PhD,Employed,47048,218,7333,48,12.9,Car,5175.28,9,5,0.11,87.38,4,2,15,2,4,741,1
+CUST_562,60,Male,Divorced,PhD,Self-Employed,44676,188,23564,60,24.99,Home Improvement,27252.36,9,2,0.61,82.88,0,2,19,2,0,756,1
+CUST_563,61,Female,Divorced,Bachelors,Self-Employed,47907,138,17313,12,10.4,Home Improvement,27786.06,10,3,0.58,85.36,1,2,17,0,3,311,1
+CUST_564,65,Male,Married,PhD,Employed,33423,153,13395,60,16.33,Car,19385.34,5,1,0.58,92.02,1,2,13,3,6,690,1
+CUST_565,59,Male,Divorced,Bachelors,Employed,50648,137,5938,12,12.37,Home Improvement,42037.84,4,5,0.83,81.8,5,0,5,3,6,655,0
+CUST_566,23,Male,Widowed,Bachelors,Employed,25562,79,16524,12,6.51,Other,14314.72,5,4,0.56,75.05,5,0,25,3,4,645,0
+CUST_567,52,Female,Widowed,Masters,Employed,41906,44,3989,12,17.35,Car,20114.88,4,1,0.48,71.0,5,0,14,3,2,444,1
+CUST_568,30,Male,Widowed,Masters,Unemployed,40529,28,9456,48,21.81,Business,30396.75,10,5,0.75,86.93,0,1,18,3,2,720,1
+CUST_569,39,Female,Married,Bachelors,Unemployed,81505,187,10152,12,10.88,Other,52978.25,10,0,0.65,89.79,0,0,1,3,6,301,1
+CUST_570,41,Male,Widowed,PhD,Employed,57044,219,7153,36,7.8,Debt Consolidation,22247.16,2,4,0.39,81.51,1,2,20,3,6,707,1
+CUST_571,26,Male,Married,PhD,Unemployed,49163,183,31825,60,7.69,Home Improvement,29006.17,5,1,0.59,71.53,5,2,18,1,1,709,1
+CUST_572,42,Female,Widowed,PhD,Employed,53717,16,9504,36,7.3,Home Improvement,26858.5,10,0,0.5,96.08,3,2,8,1,6,668,1
+CUST_573,61,Male,Single,High School,Self-Employed,50240,219,2292,48,23.83,Debt Consolidation,43708.8,5,1,0.87,79.94,0,1,26,2,3,729,1
+CUST_574,57,Female,Divorced,High School,Retired,43535,86,28026,48,19.02,Debt Consolidation,32215.9,10,3,0.74,71.47,0,2,4,1,4,546,1
+CUST_575,64,Male,Widowed,PhD,Retired,39160,97,14877,60,12.0,Home Improvement,23104.4,9,0,0.59,79.38,0,0,24,3,5,367,1
+CUST_576,56,Male,Widowed,Bachelors,Employed,84719,69,10664,24,23.87,Car,33040.41,8,5,0.39,77.48,0,0,27,3,0,499,1
+CUST_577,33,Male,Widowed,PhD,Self-Employed,35484,216,13320,36,24.52,Home Improvement,13483.92,5,3,0.38,96.88,0,1,21,2,2,651,1
+CUST_578,62,Male,Widowed,PhD,Self-Employed,61124,49,23579,24,13.26,Other,23227.12,10,4,0.38,73.85,1,0,25,3,4,713,0
+CUST_579,31,Female,Widowed,Bachelors,Employed,33406,221,23233,36,23.42,Home Improvement,11692.1,3,2,0.35,97.59,0,2,24,1,0,794,1
+CUST_580,62,Male,Married,Masters,Unemployed,59646,51,5227,24,13.45,Home Improvement,35787.6,9,0,0.6,98.66,4,1,28,0,5,842,1
+CUST_581,48,Male,Married,High School,Employed,58832,237,25163,12,21.99,Other,47065.6,9,1,0.8,87.11,1,0,2,3,0,631,0
+CUST_582,40,Female,Widowed,Masters,Retired,53835,94,15398,48,21.03,Education,41991.3,9,2,0.78,92.1,2,2,5,1,4,639,1
+CUST_583,45,Male,Single,Masters,Retired,65100,189,14320,36,24.23,Business,46872.0,10,4,0.72,77.44,2,1,6,1,0,710,1
+CUST_584,51,Female,Divorced,Bachelors,Unemployed,75277,30,25130,24,20.15,Education,28605.26,9,3,0.38,94.52,4,1,17,0,5,772,1
+CUST_585,23,Female,Married,Masters,Employed,37833,223,15651,48,9.31,Car,14754.87,8,4,0.39,89.6,2,2,14,1,5,585,1
+CUST_586,47,Male,Single,High School,Unemployed,50814,159,19653,36,21.82,Business,7113.96,10,0,0.14,91.29,0,2,19,2,6,678,1
+CUST_587,46,Female,Divorced,Bachelors,Retired,36513,101,21962,60,12.69,Education,14240.07,8,2,0.39,75.9,1,1,25,1,3,771,1
+CUST_588,24,Female,Married,High School,Unemployed,45650,200,16104,12,20.95,Home Improvement,14151.5,7,4,0.31,81.21,5,1,21,1,3,525,1
+CUST_589,55,Female,Widowed,Masters,Self-Employed,41387,143,23413,60,19.11,Car,23176.72,4,3,0.56,87.08,2,0,11,1,6,589,0
+CUST_590,46,Female,Divorced,PhD,Retired,42796,130,24890,60,7.95,Home Improvement,29529.24,8,1,0.69,89.42,4,1,26,2,4,834,1
+CUST_591,33,Male,Single,High School,Retired,52211,128,25337,24,6.25,Home Improvement,44379.35,7,5,0.85,73.91,1,1,9,3,2,740,1
+CUST_592,40,Female,Single,PhD,Unemployed,60927,150,22403,12,24.44,Education,6701.97,8,0,0.11,97.99,4,0,27,3,5,688,0
+CUST_593,56,Male,Widowed,High School,Self-Employed,41656,69,11841,36,23.71,Other,7081.52,9,0,0.17,80.52,5,1,24,2,5,521,1
+CUST_594,29,Female,Divorced,High School,Retired,22945,226,13003,48,14.05,Education,15143.7,7,1,0.66,88.25,5,2,14,0,3,492,1
+CUST_595,23,Female,Single,Masters,Unemployed,52077,207,11010,48,17.84,Home Improvement,41140.83,9,1,0.79,74.45,2,1,26,3,4,327,1
+CUST_596,63,Female,Widowed,Bachelors,Self-Employed,32407,40,-2987,48,10.77,Debt Consolidation,6157.33,2,5,0.19,96.19,4,0,27,0,3,590,0
+CUST_597,24,Female,Single,PhD,Retired,41278,210,-3960,12,22.18,Other,11970.62,8,1,0.29,83.48,1,2,14,3,3,341,1
+CUST_598,27,Female,Married,High School,Unemployed,53057,99,4411,60,17.13,Debt Consolidation,33425.91,7,0,0.63,72.3,5,2,26,1,2,558,1
+CUST_599,26,Male,Single,High School,Employed,50491,126,1583,48,7.37,Home Improvement,40392.8,5,0,0.8,76.59,0,1,0,3,5,437,1
+CUST_600,27,Female,Widowed,High School,Unemployed,65598,35,17408,24,11.38,Business,24927.24,10,1,0.38,90.25,0,2,8,1,0,828,1
+CUST_601,33,Male,Widowed,Masters,Retired,62733,222,17070,24,8.85,Education,17565.24,9,4,0.28,82.58,5,0,28,0,0,774,0
+CUST_602,45,Male,Widowed,High School,Self-Employed,52987,233,8193,24,20.87,Debt Consolidation,23314.28,3,0,0.44,92.44,2,0,30,3,6,489,1
+CUST_603,52,Female,Married,Bachelors,Unemployed,42228,66,11803,48,15.0,Car,24492.24,4,0,0.58,82.89,2,2,3,3,4,738,1
+CUST_604,55,Female,Widowed,Bachelors,Self-Employed,48995,150,-2243,12,15.64,Other,18128.15,1,0,0.37,87.2,1,0,28,2,3,337,1
+CUST_605,51,Male,Widowed,Masters,Retired,64131,210,25538,60,24.43,Other,14108.82,9,2,0.22,99.93,0,1,12,2,2,687,1
+CUST_606,31,Male,Widowed,Bachelors,Employed,60379,22,16730,12,7.52,Debt Consolidation,19321.28,6,3,0.32,76.76,3,1,3,3,4,485,1
+CUST_607,54,Male,Divorced,PhD,Unemployed,41076,48,24240,12,7.6,Other,9447.48,7,3,0.23,71.89,5,0,26,0,5,564,1
+CUST_608,35,Female,Single,Masters,Self-Employed,43045,119,20612,48,11.51,Other,28840.15,9,3,0.67,83.79,3,0,30,2,1,616,0
+CUST_609,56,Male,Widowed,PhD,Self-Employed,71280,52,23569,24,17.13,Debt Consolidation,55598.4,9,0,0.78,89.71,4,1,25,1,6,558,1
+CUST_610,47,Male,Single,Masters,Employed,22925,120,8870,24,9.2,Home Improvement,16506.0,2,3,0.72,84.88,2,2,1,3,2,536,1
+CUST_611,21,Male,Married,PhD,Retired,34673,199,11557,48,14.44,Business,22884.18,5,0,0.66,71.9,1,1,26,1,1,385,1
+CUST_612,44,Female,Divorced,Bachelors,Employed,50914,59,20986,60,20.92,Business,19347.32,2,2,0.38,80.73,0,1,15,1,6,803,1
+CUST_613,29,Male,Widowed,PhD,Unemployed,46417,17,12263,12,22.39,Car,24601.01,3,2,0.53,77.07,1,2,27,1,5,798,1
+CUST_614,34,Female,Married,Masters,Unemployed,45659,159,12656,60,17.15,Other,37440.38,1,0,0.82,98.27,0,2,7,3,6,339,1
+CUST_615,64,Female,Widowed,Masters,Self-Employed,44662,119,20637,60,13.65,Car,25010.72,7,3,0.56,79.18,1,2,19,0,6,506,1
+CUST_616,43,Male,Widowed,Masters,Retired,43178,189,12171,24,23.82,Other,26338.58,1,1,0.61,75.01,0,1,4,2,0,495,1
+CUST_617,37,Male,Divorced,High School,Self-Employed,65878,97,-686,12,17.42,Debt Consolidation,40844.36,7,1,0.62,85.21,2,2,20,1,3,359,1
+CUST_618,54,Female,Widowed,High School,Retired,56043,203,8557,36,16.42,Home Improvement,25219.35,5,3,0.45,86.3,5,1,7,0,2,600,1
+CUST_619,46,Female,Widowed,Masters,Employed,55450,71,20245,36,19.61,Business,22734.5,5,1,0.41,89.72,5,0,18,0,4,361,1
+CUST_620,43,Female,Single,Bachelors,Retired,28223,220,13957,24,21.9,Business,4797.91,10,2,0.17,78.16,5,2,7,1,5,541,1
+CUST_621,46,Female,Single,PhD,Unemployed,22951,186,19299,48,9.96,Debt Consolidation,18131.29,5,2,0.79,74.94,0,0,2,2,2,519,1
+CUST_622,56,Female,Divorced,Masters,Employed,54321,129,17081,48,9.06,Education,18469.14,5,3,0.34,76.4,2,0,24,1,5,563,1
+CUST_623,32,Female,Divorced,High School,Self-Employed,57263,216,19452,12,23.51,Debt Consolidation,8589.45,4,2,0.15,91.41,0,1,22,0,6,644,1
+CUST_624,35,Female,Married,Bachelors,Retired,51201,72,7072,48,19.04,Education,34816.68,9,3,0.68,77.33,2,0,6,2,5,716,0
+CUST_625,28,Male,Single,Masters,Self-Employed,45412,136,19815,36,11.86,Car,37237.84,4,5,0.82,92.93,1,2,25,0,6,335,1
+CUST_626,59,Male,Married,Masters,Self-Employed,51614,166,18406,60,21.33,Debt Consolidation,35613.66,10,3,0.69,78.67,5,0,22,3,1,646,0
+CUST_627,57,Male,Widowed,Masters,Self-Employed,64905,135,1504,48,13.48,Business,48029.7,4,0,0.74,82.29,4,2,11,2,1,476,1
+CUST_628,38,Female,Widowed,Masters,Self-Employed,63307,16,22280,24,22.34,Debt Consolidation,46847.18,10,1,0.74,81.11,5,1,24,1,1,427,1
+CUST_629,47,Female,Widowed,High School,Self-Employed,47873,131,30275,12,23.04,Home Improvement,35426.02,7,3,0.74,85.86,2,2,1,2,1,403,1
+CUST_630,44,Male,Single,High School,Self-Employed,63575,104,2976,60,6.0,Education,44502.5,9,3,0.7,95.68,1,2,26,0,0,844,1
+CUST_631,23,Male,Widowed,PhD,Self-Employed,32912,9,9688,24,13.41,Home Improvement,6582.4,8,5,0.2,94.59,3,1,17,2,5,521,1
+CUST_632,60,Male,Married,Bachelors,Employed,39612,214,21308,12,21.75,Business,25351.68,3,2,0.64,97.73,0,2,20,1,3,735,1
+CUST_633,55,Female,Widowed,Masters,Employed,54033,173,3198,60,14.62,Education,43766.73,9,5,0.81,79.59,0,1,11,3,3,362,1
+CUST_634,24,Female,Widowed,PhD,Unemployed,76282,142,32312,12,12.99,Debt Consolidation,57211.5,8,1,0.75,83.41,1,2,16,0,1,512,1
+CUST_635,48,Female,Single,High School,Self-Employed,36331,211,11007,24,8.83,Debt Consolidation,3996.41,10,4,0.11,97.28,4,2,22,3,6,481,1
+CUST_636,62,Female,Single,PhD,Employed,60544,203,23517,24,23.96,Debt Consolidation,16952.32,1,5,0.28,97.86,5,1,7,2,2,692,1
+CUST_637,52,Male,Married,Bachelors,Retired,34858,233,-1350,36,6.56,Home Improvement,17429.0,3,0,0.5,97.87,2,1,17,1,2,739,1
+CUST_638,38,Male,Widowed,Masters,Retired,61790,139,26322,36,21.98,Car,30277.1,6,1,0.49,90.01,0,0,12,1,1,542,1
+CUST_639,27,Female,Single,High School,Employed,31241,91,25073,60,24.84,Debt Consolidation,13746.04,8,5,0.44,70.67,5,0,10,2,5,543,1
+CUST_640,56,Female,Married,Masters,Unemployed,47236,60,21256,36,17.4,Education,9919.56,10,4,0.21,87.3,4,1,0,2,6,301,1
+CUST_641,49,Male,Widowed,PhD,Retired,63420,137,24569,48,10.96,Debt Consolidation,8244.6,3,1,0.13,72.7,0,0,4,1,3,501,1
+CUST_642,32,Female,Single,PhD,Retired,83264,155,11185,12,10.22,Home Improvement,18318.08,9,5,0.22,76.15,2,1,21,1,2,450,1
+CUST_643,34,Male,Widowed,High School,Unemployed,32859,225,24480,48,6.39,Education,11500.65,8,3,0.35,94.73,4,0,3,2,3,735,0
+CUST_644,29,Female,Single,Masters,Self-Employed,56605,48,14265,12,15.22,Education,24906.2,9,3,0.44,86.73,3,1,16,3,4,807,1
+CUST_645,61,Male,Widowed,Masters,Self-Employed,56639,27,15105,12,16.35,Debt Consolidation,19257.26,6,0,0.34,99.43,5,2,0,2,2,495,1
+CUST_646,38,Male,Single,Masters,Self-Employed,63116,221,14340,36,11.86,Car,11360.88,4,1,0.18,83.4,3,2,29,2,3,666,1
+CUST_647,59,Female,Single,Bachelors,Unemployed,45321,127,9029,24,21.06,Business,21300.87,7,5,0.47,90.18,3,0,22,1,4,617,0
+CUST_648,42,Male,Widowed,Bachelors,Retired,66473,63,25348,36,14.99,Business,45866.37,10,4,0.69,83.18,2,1,16,2,0,722,1
+CUST_649,55,Female,Widowed,PhD,Retired,46173,51,4699,36,14.07,Home Improvement,30012.45,10,0,0.65,92.67,3,0,21,0,4,564,1
+CUST_650,35,Female,Widowed,PhD,Retired,48651,206,19639,12,7.9,Other,22865.97,5,1,0.47,96.03,5,0,14,3,6,736,0
+CUST_651,42,Male,Widowed,Masters,Retired,51187,131,11843,36,18.79,Car,38390.25,4,5,0.75,78.83,1,1,1,2,3,631,1
+CUST_652,25,Male,Divorced,Bachelors,Employed,51463,161,9581,12,5.8,Home Improvement,26246.13,10,1,0.51,95.61,5,0,5,2,1,710,0
+CUST_653,60,Female,Divorced,PhD,Self-Employed,45092,225,19402,24,21.45,Other,9469.32,6,4,0.21,82.53,1,0,2,1,3,488,1
+CUST_654,28,Male,Widowed,Masters,Unemployed,63932,70,6526,12,14.68,Education,38359.2,3,2,0.6,96.91,3,2,15,2,2,444,1
+CUST_655,22,Male,Widowed,Masters,Self-Employed,56942,136,9279,24,24.77,Debt Consolidation,27332.16,8,1,0.48,73.07,2,2,29,1,0,795,1
+CUST_656,33,Female,Married,Bachelors,Unemployed,66762,212,-862,24,21.2,Business,54077.22,3,1,0.81,73.76,1,0,17,3,0,696,0
+CUST_657,48,Female,Single,Masters,Self-Employed,60906,53,-506,60,18.41,Home Improvement,24971.46,7,0,0.41,91.76,0,1,8,2,1,636,1
+CUST_658,49,Male,Divorced,PhD,Unemployed,55219,93,4155,60,5.34,Business,20983.22,2,0,0.38,76.64,3,0,27,0,3,795,0
+CUST_659,45,Female,Single,High School,Retired,41424,55,17944,36,11.06,Other,32310.72,1,2,0.78,78.0,1,0,3,1,3,391,1
+CUST_660,57,Female,Single,Masters,Retired,47865,225,17038,60,6.92,Debt Consolidation,33026.85,7,2,0.69,72.26,0,0,5,2,6,591,0
+CUST_661,21,Male,Widowed,Bachelors,Unemployed,22925,158,8668,36,17.96,Education,3897.25,10,3,0.17,76.72,0,0,18,2,3,786,0
+CUST_662,36,Female,Widowed,Masters,Self-Employed,52653,44,9880,60,21.76,Car,24746.91,7,4,0.47,85.59,0,2,30,0,6,816,1
+CUST_663,58,Male,Divorced,Bachelors,Employed,49444,127,10542,36,19.89,Education,23733.12,1,3,0.48,78.53,1,2,12,3,4,503,1
+CUST_664,44,Female,Married,Bachelors,Unemployed,39943,102,11974,48,6.14,Home Improvement,8388.03,1,3,0.21,96.27,5,0,5,0,3,460,1
+CUST_665,22,Female,Widowed,PhD,Employed,55909,218,7571,36,17.38,Other,38577.21,7,4,0.69,75.56,1,1,6,2,5,617,1
+CUST_666,45,Female,Divorced,Bachelors,Self-Employed,29784,166,23605,36,17.54,Car,8935.2,8,4,0.3,90.3,3,0,23,2,5,837,0
+CUST_667,59,Female,Married,Masters,Unemployed,44798,232,14749,60,13.98,Other,25534.86,8,2,0.57,96.53,3,0,13,3,0,804,0
+CUST_668,61,Female,Single,Masters,Retired,59828,140,20399,48,12.26,Education,52050.36,3,3,0.87,80.13,0,1,20,0,3,775,1
+CUST_669,36,Male,Married,Masters,Employed,34912,42,15890,60,23.66,Education,20598.08,2,0,0.59,82.64,2,1,28,1,6,798,1
+CUST_670,42,Male,Widowed,High School,Self-Employed,64564,152,6833,60,13.59,Education,16786.64,8,5,0.26,75.86,2,0,6,2,2,451,1
+CUST_671,33,Male,Single,PhD,Self-Employed,35786,139,32990,36,11.19,Home Improvement,28986.66,4,1,0.81,92.75,4,1,16,2,6,401,1
+CUST_672,56,Male,Divorced,High School,Employed,58753,163,12844,60,7.86,Business,36426.86,3,2,0.62,85.49,5,0,2,1,1,414,1
+CUST_673,55,Female,Married,Bachelors,Self-Employed,48578,240,19826,24,24.92,Education,31089.92,8,1,0.64,90.09,2,0,23,3,5,405,1
+CUST_674,23,Male,Married,Masters,Employed,25530,75,17314,12,18.85,Business,4850.7,5,2,0.19,96.87,0,2,29,2,1,725,1
+CUST_675,58,Female,Divorced,PhD,Employed,53839,111,24258,48,5.79,Car,39302.47,2,3,0.73,96.77,4,1,7,0,0,553,1
+CUST_676,33,Female,Single,PhD,Employed,60492,16,15823,12,8.29,Home Improvement,52023.12,9,5,0.86,90.27,2,1,3,0,1,443,1
+CUST_677,44,Female,Divorced,PhD,Self-Employed,57538,157,11214,12,5.41,Education,5753.8,7,2,0.1,85.62,0,1,17,3,1,348,1
+CUST_678,44,Female,Divorced,Bachelors,Unemployed,80485,99,11321,48,7.81,Debt Consolidation,57144.35,7,3,0.71,87.92,5,1,28,3,2,315,1
+CUST_679,54,Female,Widowed,PhD,Employed,41704,23,14334,36,17.14,Other,17932.72,1,4,0.43,73.67,3,0,17,1,4,729,0
+CUST_680,41,Male,Divorced,PhD,Employed,56286,141,1883,24,22.59,Debt Consolidation,32083.02,3,4,0.57,89.85,0,2,20,1,2,616,1
+CUST_681,56,Male,Widowed,Bachelors,Employed,42824,84,14790,48,5.58,Business,25694.4,5,5,0.6,76.79,0,2,30,1,5,819,1
+CUST_682,30,Male,Divorced,High School,Retired,75716,130,23462,60,12.41,Home Improvement,49972.56,1,4,0.66,76.55,4,2,25,2,4,523,1
+CUST_683,58,Male,Married,Bachelors,Self-Employed,58129,175,13619,48,12.33,Car,17438.7,7,2,0.3,85.57,4,2,2,1,2,596,1
+CUST_684,25,Female,Married,Bachelors,Retired,74084,85,15453,24,13.16,Home Improvement,8149.24,7,2,0.11,94.08,0,2,7,0,1,672,1
+CUST_685,55,Female,Divorced,High School,Unemployed,46101,6,12451,48,5.89,Home Improvement,17518.38,6,2,0.38,83.83,2,1,29,1,0,792,1
+CUST_686,29,Female,Widowed,High School,Unemployed,42141,62,30574,24,13.42,Car,21491.91,8,3,0.51,84.55,0,2,30,2,6,563,1
+CUST_687,36,Female,Divorced,PhD,Self-Employed,41388,208,30482,24,14.81,Debt Consolidation,28557.72,6,2,0.69,85.17,1,0,15,2,0,778,0
+CUST_688,23,Male,Divorced,Bachelors,Unemployed,46638,151,24001,12,19.66,Debt Consolidation,6062.94,9,1,0.13,74.77,3,2,24,3,5,358,1
+CUST_689,55,Female,Married,PhD,Unemployed,18367,127,4297,60,24.33,Car,6795.79,8,0,0.37,93.18,2,1,1,0,4,740,1
+CUST_690,27,Female,Single,PhD,Unemployed,47567,208,20987,12,6.05,Car,23783.5,1,3,0.5,94.52,3,1,20,1,5,818,1
+CUST_691,48,Male,Single,High School,Retired,66826,182,11698,36,19.63,Business,37422.56,4,3,0.56,92.07,1,2,29,0,2,586,1
+CUST_692,56,Female,Widowed,High School,Unemployed,30413,45,5786,36,13.32,Business,13685.85,3,0,0.45,86.43,5,2,17,1,0,811,1
+CUST_693,31,Female,Divorced,High School,Unemployed,55539,179,15500,12,12.24,Education,17772.48,8,5,0.32,87.05,2,0,10,1,3,622,0
+CUST_694,46,Male,Widowed,PhD,Employed,49999,238,5046,36,12.8,Other,11999.76,1,3,0.24,97.96,2,1,24,2,5,523,1
+CUST_695,64,Male,Married,Bachelors,Self-Employed,51009,145,417,48,22.51,Business,36726.48,1,1,0.72,98.06,3,0,17,1,6,632,0
+CUST_696,41,Female,Married,High School,Unemployed,67173,179,21628,24,8.93,Other,40975.53,1,2,0.61,76.38,3,2,29,1,4,812,1
+CUST_697,21,Female,Married,Bachelors,Self-Employed,54763,19,6957,60,20.59,Education,12595.49,10,0,0.23,71.9,1,0,17,0,2,373,1
+CUST_698,25,Male,Divorced,Masters,Retired,62519,80,17898,48,23.76,Other,48139.63,9,1,0.77,98.27,2,1,10,1,0,597,1
+CUST_699,32,Male,Divorced,Masters,Employed,49086,210,18677,12,5.92,Debt Consolidation,43195.68,3,3,0.88,82.03,4,2,26,1,3,689,1
+CUST_700,44,Male,Single,Masters,Unemployed,58591,137,7333,12,13.97,Education,45700.98,7,2,0.78,76.34,2,1,22,0,3,417,1
+CUST_701,53,Male,Married,Bachelors,Unemployed,39741,64,15051,24,23.1,Car,27818.7,6,1,0.7,78.27,5,0,5,2,4,809,0
+CUST_702,32,Male,Divorced,Masters,Employed,45975,82,23143,12,11.18,Business,5517.0,10,2,0.12,74.5,5,1,4,2,3,538,1
+CUST_703,52,Female,Married,Bachelors,Employed,32572,155,5903,60,13.26,Car,27686.2,4,3,0.85,79.77,4,2,2,1,2,337,1
+CUST_704,21,Male,Widowed,PhD,Employed,30268,19,9239,36,20.64,Debt Consolidation,20884.92,2,5,0.69,87.41,2,0,12,3,1,498,1
+CUST_705,39,Female,Married,High School,Unemployed,42473,216,19269,48,15.81,Debt Consolidation,31005.29,4,4,0.73,80.74,3,0,14,2,0,832,0
+CUST_706,38,Male,Widowed,PhD,Employed,39943,232,11543,12,22.6,Business,15178.34,9,1,0.38,83.29,4,0,30,3,0,437,1
+CUST_707,22,Female,Married,Masters,Employed,48034,198,24066,36,13.17,Other,27379.38,7,4,0.57,83.27,3,0,29,3,5,542,1
+CUST_708,36,Female,Widowed,High School,Unemployed,63141,73,19963,60,22.35,Debt Consolidation,42304.47,6,3,0.67,90.57,1,0,8,1,0,604,0
+CUST_709,61,Female,Divorced,Bachelors,Retired,19056,35,10969,48,11.66,Debt Consolidation,6097.92,10,4,0.32,75.74,4,1,28,2,5,715,1
+CUST_710,65,Male,Divorced,Masters,Retired,53275,140,5101,36,20.43,Education,9589.5,4,0,0.18,96.33,4,0,6,2,1,822,0
+CUST_711,34,Female,Married,Masters,Employed,42926,226,14453,12,6.97,Business,21033.74,8,5,0.49,71.39,2,0,14,3,1,374,1
+CUST_712,51,Male,Divorced,Bachelors,Self-Employed,44486,69,13738,60,18.84,Car,21353.28,6,0,0.48,77.56,3,0,5,2,5,514,1
+CUST_713,24,Female,Married,PhD,Self-Employed,55153,222,-205,60,23.44,Education,43570.87,1,1,0.79,73.18,1,0,24,0,0,445,1
+CUST_714,23,Female,Married,High School,Employed,34003,220,13079,36,7.32,Home Improvement,19381.71,9,3,0.57,79.25,3,2,27,0,6,408,1
+CUST_715,40,Male,Widowed,Bachelors,Unemployed,35941,137,13701,36,19.66,Debt Consolidation,10782.3,3,1,0.3,78.1,1,1,4,2,1,694,1
+CUST_716,22,Female,Single,Bachelors,Retired,38067,40,18252,48,17.66,Business,30072.93,7,1,0.79,89.16,1,0,7,1,5,426,1
+CUST_717,33,Male,Married,High School,Employed,40576,118,14083,48,16.72,Other,6897.92,5,3,0.17,77.02,0,0,26,0,2,672,0
+CUST_718,31,Male,Married,PhD,Retired,48136,158,-7425,24,19.18,Other,5776.32,2,4,0.12,80.79,5,1,9,3,5,662,1
+CUST_719,64,Male,Widowed,Bachelors,Unemployed,41162,236,26846,60,7.13,Home Improvement,10702.12,5,2,0.26,73.78,0,0,14,2,3,837,0
+CUST_720,44,Male,Widowed,PhD,Unemployed,31441,180,16126,36,22.18,Home Improvement,5659.38,4,3,0.18,94.0,0,2,19,0,0,735,1
+CUST_721,58,Female,Single,Bachelors,Retired,52899,43,18975,48,17.04,Education,43906.17,4,2,0.83,90.94,1,0,9,0,6,546,1
+CUST_722,29,Female,Married,High School,Self-Employed,61936,205,26155,36,24.56,Debt Consolidation,48310.08,1,4,0.78,72.05,4,1,28,2,4,531,1
+CUST_723,63,Male,Single,PhD,Unemployed,40115,230,26228,36,7.26,Debt Consolidation,6819.55,9,3,0.17,86.42,1,2,12,0,1,322,1
+CUST_724,64,Female,Single,Masters,Employed,51121,183,12172,60,15.75,Home Improvement,11757.83,8,5,0.23,94.02,1,0,6,3,6,674,0
+CUST_725,28,Female,Single,Masters,Unemployed,36325,135,25177,36,7.78,Home Improvement,6901.75,3,4,0.19,70.51,4,0,9,2,5,505,1
+CUST_726,44,Female,Widowed,PhD,Self-Employed,63703,55,11666,48,9.81,Car,7007.33,9,5,0.11,79.93,0,0,7,1,0,326,1
+CUST_727,22,Male,Married,Bachelors,Unemployed,47485,197,32010,48,7.82,Business,13770.65,8,3,0.29,94.4,4,2,22,2,2,342,1
+CUST_728,28,Female,Widowed,Bachelors,Employed,77515,228,22038,36,15.22,Debt Consolidation,14727.85,2,2,0.19,99.23,3,2,25,2,4,334,1
+CUST_729,31,Male,Divorced,High School,Self-Employed,36208,183,20834,60,20.84,Debt Consolidation,26069.76,7,2,0.72,76.34,3,1,20,3,0,624,1
+CUST_730,26,Female,Married,Bachelors,Unemployed,88109,72,19505,24,24.89,Debt Consolidation,41411.23,6,3,0.47,97.23,5,2,9,3,3,670,1
+CUST_731,55,Female,Single,PhD,Unemployed,41267,150,684,36,21.01,Education,27648.89,8,5,0.67,81.3,1,2,21,2,4,744,1
+CUST_732,49,Female,Married,Masters,Employed,49567,92,16397,12,13.51,Home Improvement,22800.82,10,0,0.46,98.96,5,0,13,3,5,726,0
+CUST_733,44,Male,Single,Bachelors,Unemployed,54675,18,9768,12,7.59,Education,22416.75,9,3,0.41,86.53,2,1,2,1,0,630,1
+CUST_734,30,Female,Divorced,PhD,Unemployed,66708,97,22567,36,23.21,Car,47362.68,7,1,0.71,91.28,5,2,29,1,2,411,1
+CUST_735,38,Female,Married,PhD,Self-Employed,71324,62,32434,48,12.29,Other,34235.52,6,0,0.48,77.25,3,2,7,0,3,820,1
+CUST_736,34,Male,Widowed,Masters,Employed,20463,214,-4485,24,13.07,Business,4706.49,6,0,0.23,91.07,3,0,11,0,4,565,1
+CUST_737,58,Male,Widowed,Bachelors,Employed,41446,82,12669,24,23.78,Car,29426.66,2,4,0.71,92.29,1,1,5,0,6,429,1
+CUST_738,47,Female,Single,Bachelors,Unemployed,36093,125,10412,60,21.68,Education,20573.01,4,3,0.57,88.09,2,2,21,2,4,359,1
+CUST_739,62,Female,Single,Masters,Self-Employed,10000,49,18179,48,12.71,Business,2300.0,7,2,0.23,75.91,1,1,21,3,3,670,1
+CUST_740,21,Male,Married,PhD,Self-Employed,47046,216,16750,24,21.05,Education,34343.58,8,5,0.73,95.26,0,2,21,1,4,346,1
+CUST_741,21,Male,Married,Bachelors,Employed,43567,147,26003,36,12.33,Other,16119.79,5,2,0.37,89.74,4,0,18,0,6,331,1
+CUST_742,64,Male,Single,PhD,Unemployed,30829,169,14669,36,22.98,Other,17880.82,10,3,0.58,89.32,1,0,0,0,2,718,0
+CUST_743,43,Female,Widowed,Bachelors,Retired,56324,118,12320,12,11.71,Car,39426.8,1,1,0.7,82.69,5,2,7,0,0,743,1
+CUST_744,42,Female,Divorced,Bachelors,Self-Employed,77669,73,19682,12,5.04,Home Improvement,48154.78,4,3,0.62,83.29,5,0,8,3,0,441,1
+CUST_745,49,Male,Divorced,PhD,Unemployed,63387,12,11090,36,19.73,Business,13945.14,4,1,0.22,92.48,3,1,27,0,1,697,1
+CUST_746,24,Male,Married,Masters,Unemployed,73631,121,21327,48,22.58,Education,39024.43,3,1,0.53,87.63,2,2,0,2,1,454,1
+CUST_747,34,Female,Single,Masters,Retired,47307,88,6987,48,15.39,Home Improvement,15611.31,10,3,0.33,84.72,2,1,13,2,5,825,1
+CUST_748,46,Male,Single,High School,Self-Employed,60810,203,10421,24,13.77,Home Improvement,27972.6,2,4,0.46,87.16,0,2,19,0,5,671,1
+CUST_749,43,Male,Divorced,Bachelors,Retired,74276,127,2958,36,21.94,Business,46793.88,6,2,0.63,78.53,2,1,14,2,5,654,1
+CUST_750,33,Male,Divorced,PhD,Self-Employed,49422,72,22678,36,13.23,Business,21251.46,8,1,0.43,90.83,0,0,2,3,0,553,1
+CUST_751,40,Male,Divorced,Bachelors,Employed,60618,56,21958,36,6.36,Business,33339.9,9,5,0.55,78.94,3,1,10,3,5,766,1
+CUST_752,64,Male,Married,Bachelors,Employed,43599,36,14112,36,16.33,Car,31827.27,8,5,0.73,98.23,1,2,1,0,4,722,1
+CUST_753,22,Female,Single,PhD,Unemployed,44152,208,24114,36,16.45,Debt Consolidation,18543.84,9,3,0.42,82.51,3,1,5,0,1,771,1
+CUST_754,54,Male,Divorced,Bachelors,Unemployed,45560,115,6201,36,13.47,Other,25058.0,8,3,0.55,73.94,3,2,3,0,6,516,1
+CUST_755,32,Female,Married,PhD,Employed,30661,150,12659,12,23.03,Education,11957.79,5,1,0.39,94.16,3,0,19,3,2,575,1
+CUST_756,34,Female,Widowed,Masters,Retired,32963,224,-8329,24,24.82,Car,16151.87,6,5,0.49,75.87,0,2,4,3,2,417,1
+CUST_757,33,Female,Married,Masters,Retired,57810,72,21856,24,24.63,Other,36420.3,6,2,0.63,84.68,0,2,23,3,2,773,1
+CUST_758,56,Male,Married,PhD,Retired,69359,108,5754,60,23.89,Other,43696.17,9,4,0.63,78.09,0,2,25,3,5,703,1
+CUST_759,39,Male,Divorced,Masters,Employed,30660,210,5852,48,16.42,Debt Consolidation,5825.4,5,5,0.19,73.88,3,2,3,2,4,506,1
+CUST_760,64,Male,Widowed,High School,Unemployed,21471,219,11916,24,22.01,Car,9876.66,4,4,0.46,92.3,2,1,10,0,4,650,1
+CUST_761,44,Female,Single,PhD,Unemployed,32458,219,9147,24,5.82,Home Improvement,23694.34,3,5,0.73,71.2,5,0,4,2,2,651,0
+CUST_762,49,Female,Married,High School,Unemployed,49830,97,2985,36,12.91,Debt Consolidation,29898.0,1,3,0.6,96.06,2,2,2,2,4,656,1
+CUST_763,46,Male,Married,Masters,Self-Employed,59564,44,5506,48,14.37,Education,14891.0,2,0,0.25,78.0,4,2,23,0,6,815,1
+CUST_764,46,Female,Divorced,Bachelors,Retired,53425,165,15270,24,23.03,Debt Consolidation,45411.25,8,1,0.85,83.79,4,0,17,1,5,479,1
+CUST_765,38,Male,Single,Bachelors,Self-Employed,66044,83,19321,12,10.29,Car,6604.4,9,5,0.1,90.96,1,1,28,2,5,402,1
+CUST_766,53,Male,Widowed,Bachelors,Self-Employed,58192,184,31344,60,13.1,Other,16875.68,1,4,0.29,76.09,2,0,8,3,2,486,1
+CUST_767,47,Male,Widowed,PhD,Self-Employed,69552,47,16598,60,13.8,Education,38949.12,3,5,0.56,94.34,1,0,5,0,3,732,0
+CUST_768,54,Male,Married,Masters,Self-Employed,60507,189,8189,12,5.34,Debt Consolidation,41749.83,3,4,0.69,97.4,2,0,21,0,4,836,0
+CUST_769,35,Male,Widowed,High School,Retired,37938,200,12466,48,16.39,Other,9105.12,9,3,0.24,82.88,3,0,7,1,2,728,0
+CUST_770,49,Male,Divorced,Masters,Retired,49460,21,12693,12,24.78,Debt Consolidation,18300.2,3,4,0.37,87.32,2,2,8,1,1,725,1
+CUST_771,24,Male,Single,Masters,Unemployed,31880,58,18438,36,13.59,Debt Consolidation,10839.2,10,0,0.34,75.4,4,1,4,3,5,433,1
+CUST_772,56,Female,Widowed,PhD,Retired,49516,238,27799,36,9.86,Business,25253.16,6,4,0.51,73.44,5,2,6,2,3,771,1
+CUST_773,44,Male,Single,High School,Self-Employed,81221,205,22582,60,22.63,Debt Consolidation,40610.5,10,2,0.5,71.15,4,0,22,3,2,791,0
+CUST_774,34,Female,Widowed,PhD,Unemployed,42797,99,34615,48,5.98,Education,4707.67,2,2,0.11,97.55,5,2,16,2,2,321,1
+CUST_775,55,Female,Widowed,Bachelors,Self-Employed,42020,160,2924,36,5.52,Other,26052.4,9,4,0.62,94.21,1,1,5,0,6,372,1
+CUST_776,52,Female,Divorced,Bachelors,Employed,52461,49,5146,36,14.7,Debt Consolidation,43018.02,2,4,0.82,97.09,1,1,13,2,2,364,1
+CUST_777,60,Male,Single,Bachelors,Employed,53678,198,16199,12,24.18,Business,19860.86,8,0,0.37,78.04,2,1,2,0,6,785,1
+CUST_778,32,Female,Single,High School,Unemployed,46200,51,14080,12,22.18,Business,28644.0,3,5,0.62,90.55,4,2,13,0,3,457,1
+CUST_779,21,Male,Widowed,High School,Self-Employed,48089,108,13963,60,14.79,Other,42799.21,2,0,0.89,76.55,1,1,14,0,6,425,1
+CUST_780,57,Female,Widowed,High School,Employed,69899,46,7883,24,9.81,Other,35648.49,8,5,0.51,71.64,1,1,2,0,1,452,1
+CUST_781,39,Male,Divorced,PhD,Self-Employed,55807,239,25877,36,12.49,Education,49110.16,1,2,0.88,82.13,4,1,5,3,4,782,1
+CUST_782,50,Female,Married,Masters,Self-Employed,30280,27,6628,24,20.94,Education,16351.2,1,2,0.54,89.09,5,2,29,0,3,726,1
+CUST_783,41,Male,Single,High School,Self-Employed,76371,150,2084,48,6.0,Debt Consolidation,9164.52,1,4,0.12,82.5,3,0,30,3,2,529,1
+CUST_784,41,Male,Married,High School,Self-Employed,50908,193,19711,60,18.7,Car,12727.0,8,2,0.25,72.79,5,0,30,0,5,533,1
+CUST_785,23,Female,Married,Masters,Retired,50133,24,11023,36,15.96,Car,6517.29,10,0,0.13,86.04,2,1,3,3,1,448,1
+CUST_786,44,Female,Single,Bachelors,Self-Employed,43434,102,23097,60,11.78,Debt Consolidation,6080.76,5,2,0.14,94.25,5,1,5,0,6,706,1
+CUST_787,38,Male,Divorced,Bachelors,Retired,46954,166,24542,24,22.97,Home Improvement,37563.2,6,0,0.8,80.76,3,0,27,0,2,836,0
+CUST_788,25,Female,Widowed,Bachelors,Self-Employed,41778,216,10500,36,5.25,Education,23813.46,8,4,0.57,99.75,4,1,2,0,5,496,1
+CUST_789,27,Male,Widowed,Bachelors,Unemployed,59125,74,8887,24,6.28,Other,33110.0,5,5,0.56,98.86,5,2,20,0,3,775,1
+CUST_790,25,Female,Single,Masters,Employed,33276,204,16094,36,7.31,Debt Consolidation,7653.48,2,3,0.23,85.37,2,2,15,1,3,765,1
+CUST_791,29,Male,Divorced,High School,Self-Employed,52646,54,7973,36,5.98,Car,21058.4,2,0,0.4,94.35,0,1,0,2,2,680,1
+CUST_792,36,Male,Widowed,PhD,Retired,63496,166,10525,60,13.46,Education,33017.92,5,1,0.52,84.49,5,1,14,0,6,604,1
+CUST_793,35,Female,Single,PhD,Retired,41732,7,1740,36,15.77,Education,11684.96,6,0,0.28,97.52,0,1,30,1,2,795,1
+CUST_794,58,Male,Married,High School,Unemployed,59563,180,12233,60,8.48,Education,47650.4,3,2,0.8,87.51,5,0,4,3,0,612,0
+CUST_795,45,Male,Single,High School,Unemployed,79199,75,24411,12,13.76,Other,63359.2,7,4,0.8,78.06,4,1,19,2,2,482,1
+CUST_796,35,Male,Married,High School,Self-Employed,58085,107,19732,36,12.99,Home Improvement,13359.55,7,5,0.23,94.76,0,1,5,2,0,539,1
+CUST_797,30,Male,Widowed,Bachelors,Employed,37695,200,19334,36,14.26,Car,7539.0,10,2,0.2,96.51,0,0,20,2,3,570,1
+CUST_798,34,Female,Widowed,Bachelors,Retired,49216,9,14292,12,21.1,Car,37896.32,5,5,0.77,73.13,2,1,27,2,4,605,1
+CUST_799,56,Female,Married,PhD,Unemployed,50561,234,15466,12,10.74,Other,24774.89,3,5,0.49,98.81,5,2,17,0,3,479,1
+CUST_800,33,Female,Widowed,PhD,Employed,25377,28,8043,24,14.6,Business,5075.4,2,2,0.2,77.68,3,2,4,3,4,496,1
+CUST_801,54,Female,Widowed,Bachelors,Employed,58964,79,9827,24,9.5,Home Improvement,14741.0,8,0,0.25,94.87,2,0,19,2,5,602,0
+CUST_802,23,Female,Married,High School,Retired,59537,129,8566,12,16.84,Business,13693.51,8,0,0.23,88.46,2,1,28,0,4,538,1
+CUST_803,35,Female,Single,PhD,Unemployed,59902,99,23405,48,14.41,Car,37738.26,4,5,0.63,71.29,0,2,15,2,3,526,1
+CUST_804,27,Male,Married,High School,Retired,47464,206,21025,24,23.14,Other,5695.68,9,1,0.12,90.16,5,0,26,3,1,644,0
+CUST_805,32,Female,Single,Masters,Self-Employed,41955,125,28682,24,11.9,Debt Consolidation,28529.4,1,5,0.68,82.4,0,2,29,0,5,469,1
+CUST_806,36,Male,Widowed,PhD,Employed,51766,28,11639,12,18.78,Business,40895.14,2,2,0.79,84.85,1,1,2,3,6,566,1
+CUST_807,28,Female,Single,Bachelors,Employed,41509,218,21307,24,15.51,Education,19094.14,5,2,0.46,96.74,4,2,20,1,0,569,1
+CUST_808,43,Male,Married,Bachelors,Unemployed,60023,10,3863,12,11.91,Other,19807.59,2,2,0.33,77.74,0,0,15,2,3,353,1
+CUST_809,60,Male,Widowed,Masters,Employed,10965,208,19114,24,11.01,Debt Consolidation,3618.45,9,2,0.33,86.2,0,1,20,1,3,677,1
+CUST_810,41,Female,Divorced,Bachelors,Retired,63689,60,20880,12,19.38,Business,24201.82,4,0,0.38,79.92,0,1,6,0,3,594,1
+CUST_811,23,Female,Divorced,PhD,Unemployed,56123,65,7700,12,14.67,Home Improvement,9540.91,2,5,0.17,91.89,5,2,12,2,3,617,1
+CUST_812,28,Male,Married,Bachelors,Unemployed,49856,232,18072,24,6.77,Education,27420.8,7,0,0.55,93.84,1,1,19,2,1,518,1
+CUST_813,41,Male,Single,PhD,Retired,52274,9,11564,24,23.83,Education,6795.62,9,5,0.13,93.74,0,2,4,0,2,401,1
+CUST_814,53,Female,Single,High School,Self-Employed,39714,25,5153,48,21.08,Home Improvement,5559.96,4,4,0.14,74.75,0,2,8,2,1,342,1
+CUST_815,64,Male,Divorced,Bachelors,Self-Employed,44422,93,20902,24,15.51,Home Improvement,36426.04,4,1,0.82,84.56,3,1,21,1,2,693,1
+CUST_816,25,Male,Widowed,Masters,Employed,24420,31,8534,12,11.2,Car,8547.0,8,4,0.35,70.88,3,2,28,2,3,397,1
+CUST_817,35,Male,Widowed,Bachelors,Self-Employed,85645,78,15784,24,20.79,Car,8564.5,9,2,0.1,74.12,3,2,24,1,6,586,1
+CUST_818,37,Female,Married,PhD,Employed,43808,101,25718,36,15.47,Education,4818.88,9,0,0.11,74.31,5,2,4,2,3,847,1
+CUST_819,48,Male,Single,Bachelors,Retired,29569,100,17389,48,10.49,Car,18332.78,5,3,0.62,80.35,1,0,10,0,1,567,1
+CUST_820,28,Male,Single,PhD,Retired,48453,162,7206,48,9.59,Car,17927.61,9,5,0.37,81.55,5,0,17,0,2,413,1
+CUST_821,61,Male,Married,Bachelors,Unemployed,35175,175,18444,12,11.28,Car,15828.75,6,1,0.45,88.52,3,0,22,3,3,687,0
+CUST_822,38,Male,Divorced,PhD,Employed,59539,198,22750,12,23.03,Business,23815.6,7,4,0.4,94.57,2,2,2,3,5,813,1
+CUST_823,21,Male,Married,PhD,Employed,50549,196,15363,48,12.38,Education,30834.89,10,5,0.61,81.67,1,1,3,3,0,749,1
+CUST_824,45,Male,Divorced,Bachelors,Unemployed,37773,86,22389,24,20.36,Home Improvement,26063.37,2,2,0.69,72.83,3,2,20,1,0,585,1
+CUST_825,58,Male,Single,Masters,Retired,29879,63,7101,12,15.88,Education,24799.57,1,4,0.83,87.12,5,0,4,1,2,742,0
+CUST_826,27,Female,Single,High School,Retired,85911,17,-2685,24,22.62,Debt Consolidation,45532.83,4,0,0.53,91.67,5,1,0,1,1,533,1
+CUST_827,27,Female,Single,PhD,Retired,43183,216,8849,36,7.16,Education,24182.48,10,1,0.56,75.25,1,1,15,0,1,308,1
+CUST_828,63,Female,Single,PhD,Self-Employed,45077,87,20474,48,10.92,Car,21636.96,1,2,0.48,92.0,3,0,7,3,2,808,0
+CUST_829,21,Male,Widowed,PhD,Retired,49852,45,21415,36,14.6,Car,26920.08,10,2,0.54,95.71,3,2,21,2,5,799,1
+CUST_830,45,Female,Widowed,High School,Retired,63312,155,21137,48,15.05,Other,25324.8,9,1,0.4,83.43,3,1,8,1,1,720,1
+CUST_831,33,Male,Married,Masters,Self-Employed,65310,22,5261,12,14.13,Education,39186.0,1,5,0.6,93.07,5,2,3,3,4,791,1
+CUST_832,60,Male,Married,Bachelors,Unemployed,51004,208,2414,48,15.54,Debt Consolidation,32132.52,10,2,0.63,85.14,4,2,19,3,2,694,1
+CUST_833,63,Female,Single,Bachelors,Employed,46489,147,3867,48,11.21,Home Improvement,36261.42,10,2,0.78,81.11,2,1,29,0,1,512,1
+CUST_834,41,Female,Divorced,PhD,Retired,51050,135,10266,48,19.43,Education,45945.0,3,2,0.9,77.69,2,2,0,0,1,550,1
+CUST_835,44,Male,Single,High School,Self-Employed,59992,171,23173,36,19.91,Car,26396.48,6,3,0.44,83.77,4,1,3,0,3,349,1
+CUST_836,45,Female,Single,Bachelors,Self-Employed,38224,158,9500,24,23.3,Business,8027.04,8,1,0.21,84.37,4,0,18,1,4,689,0
+CUST_837,34,Male,Divorced,Masters,Self-Employed,59645,18,13541,24,22.51,Education,25050.9,9,0,0.42,98.15,5,1,21,1,1,485,1
+CUST_838,51,Male,Widowed,Masters,Self-Employed,27383,131,23242,12,7.51,Debt Consolidation,13417.67,3,1,0.49,93.18,3,2,17,1,1,547,1
+CUST_839,36,Female,Single,High School,Retired,87309,223,17829,24,21.52,Debt Consolidation,70720.29,2,5,0.81,99.67,5,1,29,1,3,797,1
+CUST_840,39,Female,Single,PhD,Self-Employed,38824,79,20739,12,15.06,Education,7764.8,10,4,0.2,84.06,3,2,29,1,5,354,1
+CUST_841,47,Female,Widowed,PhD,Employed,44527,236,28387,12,7.82,Debt Consolidation,29833.09,2,5,0.67,78.56,1,2,17,1,2,426,1
+CUST_842,41,Male,Widowed,High School,Retired,51919,37,11078,12,5.84,Home Improvement,29593.83,5,2,0.57,71.92,1,1,11,3,3,413,1
+CUST_843,50,Female,Single,Masters,Unemployed,51456,119,21746,24,21.93,Business,31902.72,2,0,0.62,74.46,0,0,14,1,6,618,0
+CUST_844,47,Female,Widowed,Masters,Retired,50091,52,13059,12,12.52,Other,28050.96,2,4,0.56,87.2,4,2,20,1,2,338,1
+CUST_845,51,Male,Single,Masters,Employed,65307,85,12906,48,19.58,Debt Consolidation,11755.26,4,4,0.18,70.24,4,1,10,1,4,409,1
+CUST_846,38,Male,Married,Bachelors,Unemployed,62170,224,21693,60,16.16,Home Improvement,46627.5,8,2,0.75,86.62,1,0,11,1,5,496,1
+CUST_847,34,Male,Divorced,PhD,Self-Employed,76453,184,13229,12,17.42,Other,47400.86,9,2,0.62,71.99,0,2,9,3,6,627,1
+CUST_848,36,Female,Divorced,High School,Retired,41818,77,13817,48,12.78,Education,22581.72,2,0,0.54,87.36,4,2,22,2,3,487,1
+CUST_849,25,Male,Married,Bachelors,Unemployed,41081,164,13863,12,5.03,Car,9448.63,2,0,0.23,74.22,5,0,30,0,3,760,0
+CUST_850,49,Female,Widowed,High School,Retired,75887,157,14543,24,20.71,Education,25801.58,1,5,0.34,93.26,1,0,28,2,3,446,1
+CUST_851,60,Female,Single,High School,Employed,44892,143,8000,24,18.83,Home Improvement,28730.88,8,5,0.64,87.03,3,0,15,0,6,596,0
+CUST_852,31,Female,Widowed,Masters,Unemployed,53591,235,13184,48,17.47,Other,42336.89,8,2,0.79,90.02,3,1,23,1,6,718,1
+CUST_853,54,Female,Married,PhD,Employed,45226,126,25367,36,14.94,Car,32110.46,6,4,0.71,74.61,2,1,18,0,1,655,1
+CUST_854,51,Male,Divorced,Masters,Retired,43967,191,9241,36,20.2,Business,25940.53,9,4,0.59,90.3,1,1,5,3,3,369,1
+CUST_855,46,Male,Married,Bachelors,Unemployed,48464,15,16955,24,12.2,Debt Consolidation,11631.36,2,4,0.24,74.6,4,1,12,0,5,592,1
+CUST_856,50,Male,Married,PhD,Retired,33675,203,15395,60,19.43,Education,27276.75,3,5,0.81,74.11,1,0,23,2,3,775,0
+CUST_857,64,Male,Married,High School,Self-Employed,50784,100,9782,60,13.82,Home Improvement,27931.2,5,2,0.55,86.34,3,2,15,2,0,732,1
+CUST_858,37,Male,Divorced,Bachelors,Retired,54227,176,18150,48,10.69,Home Improvement,39585.71,4,5,0.73,84.02,3,2,19,2,4,507,1
+CUST_859,30,Male,Widowed,PhD,Employed,30711,213,16647,12,14.27,Debt Consolidation,12591.51,9,5,0.41,82.42,2,2,29,1,4,850,1
+CUST_860,35,Female,Single,PhD,Retired,77876,221,18258,60,14.76,Business,57628.24,3,0,0.74,70.89,4,2,14,1,6,797,1
+CUST_861,37,Female,Widowed,Masters,Employed,54333,210,8407,24,23.62,Car,23363.19,2,2,0.43,86.83,4,2,5,1,3,695,1
+CUST_862,39,Female,Widowed,High School,Self-Employed,71614,153,19722,24,11.53,Other,8593.68,3,2,0.12,83.08,4,2,19,0,2,845,1
+CUST_863,29,Female,Single,PhD,Unemployed,60958,184,18572,36,21.81,Business,9753.28,10,2,0.16,77.05,4,2,8,0,4,337,1
+CUST_864,29,Male,Divorced,Masters,Unemployed,62782,139,11372,24,19.25,Other,13184.22,10,0,0.21,70.1,2,1,23,0,3,380,1
+CUST_865,40,Female,Divorced,Masters,Retired,47784,38,13022,48,12.12,Business,26281.2,1,1,0.55,72.1,3,0,10,0,2,545,1
+CUST_866,30,Male,Married,High School,Retired,52183,117,13305,12,7.24,Car,36006.27,8,4,0.69,74.08,2,1,16,1,5,454,1
+CUST_867,57,Male,Single,PhD,Unemployed,61397,201,3946,60,5.09,Car,11051.46,4,0,0.18,72.18,3,2,16,0,2,577,1
+CUST_868,35,Male,Married,PhD,Retired,62037,130,20546,36,9.5,Education,29157.39,7,0,0.47,81.45,3,2,24,0,0,662,1
+CUST_869,54,Male,Widowed,Bachelors,Retired,52803,216,15790,48,5.53,Car,10560.6,6,2,0.2,85.24,2,1,20,1,6,437,1
+CUST_870,41,Female,Divorced,PhD,Self-Employed,46222,13,20809,24,20.69,Debt Consolidation,7857.74,3,2,0.17,85.27,1,1,15,2,2,538,1
+CUST_871,50,Male,Widowed,Masters,Self-Employed,69383,117,17363,24,15.2,Other,52037.25,5,1,0.75,82.34,1,1,14,0,0,846,1
+CUST_872,29,Male,Divorced,PhD,Self-Employed,43159,109,14334,24,20.32,Other,18126.78,6,3,0.42,76.28,4,2,22,0,3,456,1
+CUST_873,28,Male,Divorced,PhD,Retired,49601,130,16123,60,21.35,Car,29264.59,5,1,0.59,72.54,2,1,21,3,0,785,1
+CUST_874,44,Female,Married,High School,Self-Employed,17472,27,20857,12,7.73,Business,9085.44,7,2,0.52,94.35,5,2,4,0,3,659,1
+CUST_875,48,Male,Married,PhD,Unemployed,49321,177,11787,12,24.58,Car,29099.39,10,3,0.59,94.71,5,2,3,3,0,496,1
+CUST_876,50,Female,Married,Masters,Employed,65671,219,13782,12,20.66,Home Improvement,39402.6,3,2,0.6,96.68,3,0,15,0,2,650,0
+CUST_877,49,Male,Widowed,Masters,Self-Employed,92464,133,19366,48,22.32,Other,48081.28,5,2,0.52,87.61,5,1,1,1,1,559,1
+CUST_878,50,Female,Single,PhD,Self-Employed,56803,192,16924,60,24.82,Business,30105.59,1,2,0.53,79.5,0,0,4,2,1,521,1
+CUST_879,59,Female,Divorced,Bachelors,Employed,31130,133,28975,12,16.68,Debt Consolidation,11829.4,10,0,0.38,98.87,4,1,29,1,0,568,1
+CUST_880,21,Male,Single,Bachelors,Self-Employed,23873,113,19122,60,9.96,Business,10265.39,9,1,0.43,98.76,1,2,26,2,4,804,1
+CUST_881,54,Female,Widowed,High School,Retired,30003,195,30822,60,7.23,Debt Consolidation,21602.16,1,4,0.72,99.67,5,2,9,2,5,300,1
+CUST_882,21,Female,Married,PhD,Employed,32621,135,10976,36,17.64,Business,27075.43,2,2,0.83,97.92,2,1,21,1,0,800,1
+CUST_883,62,Male,Single,PhD,Retired,64520,231,15749,60,17.67,Education,7742.4,4,0,0.12,70.67,5,0,2,3,6,681,0
+CUST_884,41,Female,Divorced,High School,Retired,64914,62,3618,48,14.02,Other,42194.1,6,5,0.65,78.07,0,2,23,1,5,817,1
+CUST_885,54,Male,Single,Bachelors,Self-Employed,44975,147,12624,24,18.78,Debt Consolidation,26085.5,4,4,0.58,88.55,2,2,14,2,0,484,1
+CUST_886,53,Female,Married,Masters,Self-Employed,37956,156,9560,60,11.3,Car,10248.12,7,3,0.27,72.09,3,2,16,1,2,815,1
+CUST_887,44,Female,Widowed,PhD,Retired,49005,108,18563,36,14.11,Car,38713.95,8,3,0.79,85.01,1,2,18,2,2,383,1
+CUST_888,28,Female,Single,PhD,Self-Employed,58233,234,22005,12,12.49,Home Improvement,31445.82,9,5,0.54,77.94,5,2,19,3,2,762,1
+CUST_889,22,Female,Divorced,Masters,Retired,43848,194,13156,48,6.7,Car,18854.64,3,3,0.43,75.55,3,2,7,3,6,665,1
+CUST_890,21,Male,Divorced,Bachelors,Employed,65352,60,17052,24,10.27,Business,30715.44,6,0,0.47,78.43,5,1,17,2,6,555,1
+CUST_891,43,Female,Divorced,Bachelors,Self-Employed,36451,62,20212,48,10.62,Home Improvement,14215.89,6,2,0.39,88.64,4,1,26,3,6,374,1
+CUST_892,31,Male,Divorced,PhD,Employed,63308,198,18426,12,18.79,Education,25323.2,1,3,0.4,93.11,3,0,16,0,5,550,1
+CUST_893,33,Female,Married,Bachelors,Employed,60165,77,2747,12,5.92,Education,24667.65,7,0,0.41,96.63,5,0,12,3,5,369,1
+CUST_894,32,Female,Single,Masters,Self-Employed,47303,157,8794,60,5.2,Business,33585.13,7,5,0.71,98.8,5,1,22,1,5,351,1
+CUST_895,32,Male,Single,High School,Retired,82959,73,5023,36,5.83,Debt Consolidation,26546.88,1,5,0.32,86.39,3,2,16,2,0,425,1
+CUST_896,46,Male,Widowed,High School,Employed,37941,125,25233,36,17.72,Home Improvement,26179.29,6,1,0.69,92.67,3,0,23,1,6,319,1
+CUST_897,37,Female,Single,High School,Retired,48376,114,18960,24,17.95,Education,14512.8,4,5,0.3,84.0,1,2,10,1,5,450,1
+CUST_898,59,Female,Married,Bachelors,Retired,78821,127,14220,60,19.02,Education,19705.25,8,0,0.25,88.25,4,0,0,1,6,707,0
+CUST_899,41,Female,Divorced,Masters,Retired,48684,178,9257,12,7.48,Home Improvement,19960.44,9,2,0.41,76.68,0,1,30,0,1,618,1
+CUST_900,36,Female,Single,PhD,Retired,46709,106,13260,24,16.21,Debt Consolidation,7940.53,10,3,0.17,81.59,3,2,17,2,0,741,1
+CUST_901,34,Female,Married,High School,Employed,38725,196,7575,36,24.38,Education,25945.75,1,5,0.67,99.23,3,2,10,0,3,304,1
+CUST_902,54,Male,Married,PhD,Self-Employed,31674,83,10626,36,21.87,Business,13936.56,7,0,0.44,83.03,1,0,18,1,2,590,0
+CUST_903,23,Female,Married,High School,Self-Employed,56923,66,20244,60,20.48,Car,32446.11,4,1,0.57,97.93,1,1,16,0,0,453,1
+CUST_904,61,Male,Divorced,High School,Self-Employed,62077,127,8955,12,15.45,Debt Consolidation,14277.71,3,1,0.23,87.65,4,0,28,2,6,831,0
+CUST_905,53,Female,Divorced,Masters,Employed,64760,13,20324,48,21.92,Other,41446.4,1,0,0.64,98.38,1,2,18,2,0,610,1
+CUST_906,43,Male,Widowed,Bachelors,Unemployed,57697,105,26280,12,5.32,Debt Consolidation,15578.19,1,5,0.27,96.75,3,2,5,1,2,335,1
+CUST_907,60,Female,Single,Bachelors,Unemployed,34569,34,32490,60,9.44,Home Improvement,24198.3,3,2,0.7,78.59,5,1,20,0,3,706,1
+CUST_908,44,Female,Widowed,PhD,Retired,52056,105,21290,12,14.83,Home Improvement,37480.32,2,5,0.72,84.22,4,1,0,2,3,399,1
+CUST_909,38,Male,Widowed,PhD,Self-Employed,43694,128,29488,36,5.88,Education,12234.32,7,2,0.28,85.99,0,2,12,3,1,789,1
+CUST_910,54,Female,Widowed,High School,Self-Employed,60057,152,22139,60,18.81,Education,47445.03,1,4,0.79,87.24,3,1,5,1,3,653,1
+CUST_911,42,Female,Single,PhD,Employed,28318,123,15160,36,20.93,Home Improvement,5380.42,6,1,0.19,93.03,0,2,30,0,4,343,1
+CUST_912,53,Female,Divorced,High School,Unemployed,28192,83,8780,48,9.71,Debt Consolidation,2819.2,1,1,0.1,77.77,4,2,14,0,1,664,1
+CUST_913,63,Female,Married,PhD,Unemployed,45674,112,27490,48,8.84,Car,20553.3,2,1,0.45,95.03,5,2,4,0,1,690,1
+CUST_914,48,Female,Married,Bachelors,Employed,45586,26,20937,12,18.3,Car,36924.66,3,3,0.81,79.14,5,0,21,0,6,831,0
+CUST_915,37,Female,Divorced,Masters,Employed,48624,238,15415,36,21.91,Debt Consolidation,35981.76,6,1,0.74,91.26,2,2,12,2,6,400,1
+CUST_916,23,Male,Married,Masters,Self-Employed,64747,32,15621,24,21.7,Car,45322.9,5,5,0.7,96.23,1,2,27,3,4,745,1
+CUST_917,41,Female,Widowed,Bachelors,Self-Employed,54763,105,11266,36,16.24,Car,13690.75,1,0,0.25,93.18,1,0,3,1,5,738,0
+CUST_918,38,Male,Divorced,High School,Employed,51643,83,20877,48,7.22,Business,42347.26,6,3,0.82,96.7,5,0,6,2,2,654,0
+CUST_919,43,Female,Widowed,PhD,Unemployed,21389,154,19344,24,11.65,Home Improvement,4277.8,3,2,0.2,99.74,5,0,12,0,2,664,0
+CUST_920,27,Female,Divorced,Bachelors,Employed,43656,130,25820,60,23.61,Car,8731.2,7,5,0.2,71.51,5,1,19,2,0,644,1
+CUST_921,36,Male,Married,Masters,Unemployed,63748,12,22120,60,9.86,Home Improvement,57373.2,7,4,0.9,77.19,3,0,30,0,3,749,0
+CUST_922,21,Female,Widowed,High School,Employed,56472,85,25853,24,6.18,Debt Consolidation,48565.92,9,5,0.86,94.4,1,1,21,1,3,346,1
+CUST_923,40,Male,Divorced,PhD,Retired,35882,25,12658,12,7.48,Education,21888.02,8,5,0.61,77.07,0,2,29,3,0,797,1
+CUST_924,34,Male,Widowed,Bachelors,Employed,63512,59,10958,48,24.16,Home Improvement,52714.96,3,2,0.83,91.49,2,2,5,2,6,443,1
+CUST_925,48,Male,Single,PhD,Unemployed,61228,185,15970,48,11.0,Home Improvement,50206.96,6,0,0.82,92.52,2,1,10,3,1,335,1
+CUST_926,54,Female,Widowed,Masters,Self-Employed,48850,8,5943,36,8.49,Other,18563.0,8,3,0.38,92.29,0,0,17,0,4,612,0
+CUST_927,30,Female,Single,PhD,Retired,56168,143,20600,12,11.06,Car,21905.52,3,1,0.39,89.47,0,1,30,1,2,550,1
+CUST_928,50,Male,Married,High School,Unemployed,38191,170,12437,60,11.84,Business,33226.17,10,5,0.87,88.41,1,0,3,1,0,685,0
+CUST_929,29,Male,Widowed,Bachelors,Unemployed,12629,164,7135,36,12.57,Car,2020.64,8,4,0.16,79.42,4,1,19,1,1,768,1
+CUST_930,47,Male,Divorced,High School,Unemployed,30353,187,15660,36,15.04,Education,13355.32,10,2,0.44,95.86,1,1,16,1,2,435,1
+CUST_931,34,Female,Married,Masters,Employed,60442,26,15031,24,5.08,Home Improvement,35660.78,8,5,0.59,88.1,2,2,24,0,6,564,1
+CUST_932,45,Male,Divorced,Masters,Employed,44025,108,14152,36,24.4,Other,10566.0,6,2,0.24,82.04,0,1,2,2,4,558,1
+CUST_933,56,Male,Single,Bachelors,Unemployed,46048,188,11198,48,15.76,Business,31312.64,2,3,0.68,88.35,2,2,28,3,4,561,1
+CUST_934,32,Male,Divorced,Bachelors,Retired,63095,67,11490,12,22.29,Other,47321.25,8,3,0.75,74.89,2,2,7,3,2,409,1
+CUST_935,29,Male,Married,PhD,Employed,61839,217,13982,36,16.9,Education,47616.03,8,3,0.77,71.93,3,0,17,2,2,341,1
+CUST_936,44,Male,Widowed,PhD,Self-Employed,44632,55,15683,60,21.51,Debt Consolidation,9819.04,3,0,0.22,87.67,3,1,21,1,0,548,1
+CUST_937,47,Male,Married,Masters,Employed,35401,182,7616,12,17.13,Home Improvement,24426.69,7,0,0.69,78.19,3,2,23,3,3,338,1
+CUST_938,64,Male,Married,High School,Retired,88541,55,14145,12,14.86,Business,41614.27,1,1,0.47,89.29,1,2,11,3,0,637,1
+CUST_939,32,Female,Single,Masters,Unemployed,50715,196,17896,12,5.78,Education,8114.4,6,1,0.16,93.4,2,1,16,1,3,305,1
+CUST_940,65,Male,Married,High School,Employed,37053,111,19316,48,15.3,Education,11115.9,9,1,0.3,93.44,4,0,14,1,4,464,1
+CUST_941,24,Male,Divorced,High School,Self-Employed,58930,20,8082,24,24.97,Other,44197.5,1,1,0.75,91.94,1,1,4,0,6,603,1
+CUST_942,43,Male,Married,High School,Retired,57868,157,18698,48,14.48,Debt Consolidation,46873.08,1,3,0.81,86.34,1,1,26,2,6,480,1
+CUST_943,41,Female,Widowed,High School,Employed,47590,152,10546,36,20.88,Other,30933.5,2,1,0.65,98.38,0,0,7,0,3,476,1
+CUST_944,59,Female,Single,Bachelors,Unemployed,38075,239,14913,48,20.57,Other,25510.25,1,0,0.67,78.0,2,0,19,1,6,564,1
+CUST_945,63,Male,Married,Masters,Employed,59781,72,10406,48,14.21,Debt Consolidation,36466.41,6,0,0.61,74.81,2,0,19,3,2,442,1
+CUST_946,54,Male,Married,High School,Self-Employed,77937,155,28379,24,16.21,Business,51438.42,1,0,0.66,74.93,0,0,30,0,6,663,0
+CUST_947,61,Male,Single,Bachelors,Retired,58663,237,9839,60,16.65,Home Improvement,36957.69,10,1,0.63,80.7,4,2,7,1,1,377,1
+CUST_948,21,Female,Married,Masters,Employed,13989,111,19314,60,6.39,Car,2937.69,7,1,0.21,73.67,0,1,10,2,2,605,1
+CUST_949,50,Female,Married,Bachelors,Employed,36805,233,21057,36,15.83,Debt Consolidation,6624.9,1,2,0.18,85.5,5,1,6,3,1,545,1
+CUST_950,27,Female,Married,High School,Unemployed,38240,205,13406,12,22.52,Education,28680.0,7,4,0.75,96.28,3,1,20,0,5,603,1
+CUST_951,49,Male,Divorced,High School,Retired,65902,225,22697,36,21.3,Business,24383.74,2,2,0.37,80.63,3,2,24,2,0,753,1
+CUST_952,61,Male,Divorced,Masters,Retired,43604,180,15270,60,18.11,Business,6976.64,2,1,0.16,72.61,3,0,2,0,5,497,1
+CUST_953,51,Female,Single,Bachelors,Self-Employed,50859,173,4812,36,9.47,Debt Consolidation,12714.75,5,4,0.25,95.82,5,0,5,1,3,808,0
+CUST_954,44,Female,Divorced,PhD,Unemployed,37402,54,26104,24,19.15,Home Improvement,15708.84,3,2,0.42,97.21,2,2,14,1,0,666,1
+CUST_955,40,Female,Divorced,PhD,Retired,42963,74,18676,36,24.38,Car,7303.71,5,3,0.17,76.65,1,1,6,0,5,536,1
+CUST_956,28,Female,Married,Masters,Self-Employed,47163,17,-2558,12,12.54,Home Improvement,36315.51,7,0,0.77,90.95,0,0,25,0,3,756,0
+CUST_957,38,Female,Widowed,PhD,Unemployed,47086,226,16122,12,5.57,Home Improvement,41435.68,9,5,0.88,90.92,0,0,19,3,3,358,1
+CUST_958,63,Female,Widowed,Masters,Unemployed,83542,99,13176,12,14.14,Home Improvement,57643.98,8,0,0.69,91.9,4,1,25,3,1,696,1
+CUST_959,38,Male,Single,Masters,Employed,63297,80,1926,60,21.69,Debt Consolidation,32281.47,6,3,0.51,75.73,2,2,0,3,4,644,1
+CUST_960,48,Male,Single,High School,Self-Employed,61564,110,5634,60,13.33,Education,52329.4,5,5,0.85,97.65,1,1,15,0,4,329,1
+CUST_961,42,Female,Single,Masters,Self-Employed,60715,65,8483,24,20.32,Home Improvement,49786.3,8,5,0.82,72.79,0,2,26,0,2,430,1
+CUST_962,54,Male,Single,Masters,Employed,66784,110,2704,24,23.05,Other,40070.4,6,0,0.6,99.77,0,2,15,1,1,792,1
+CUST_963,55,Female,Married,Bachelors,Employed,25808,209,642,12,6.73,Home Improvement,22711.04,6,3,0.88,73.16,2,0,11,3,3,386,1
+CUST_964,58,Male,Single,PhD,Self-Employed,38443,26,23306,60,20.03,Home Improvement,32292.12,7,2,0.84,81.89,0,1,3,1,5,444,1
+CUST_965,34,Male,Married,PhD,Retired,10000,79,-735,36,21.32,Other,3600.0,10,5,0.36,89.26,1,0,11,2,1,494,1
+CUST_966,31,Female,Married,High School,Self-Employed,26773,91,4897,48,12.94,Business,23827.97,6,5,0.89,93.12,4,1,4,3,4,550,1
+CUST_967,60,Male,Divorced,High School,Self-Employed,72149,63,6860,36,6.03,Debt Consolidation,8657.88,10,2,0.12,80.51,2,0,10,0,4,337,1
+CUST_968,65,Female,Married,High School,Self-Employed,46843,120,1403,12,12.55,Education,40284.98,1,4,0.86,85.74,1,1,30,3,5,474,1
+CUST_969,41,Female,Widowed,Bachelors,Employed,48154,232,27508,24,21.64,Business,27929.32,3,4,0.58,73.25,4,0,17,0,0,644,0
+CUST_970,32,Male,Widowed,High School,Retired,29125,95,1538,24,18.05,Business,18931.25,1,1,0.65,89.24,0,0,16,2,5,522,1
+CUST_971,41,Female,Widowed,High School,Unemployed,71329,154,19948,48,21.32,Business,59203.07,8,5,0.83,95.62,0,0,17,0,3,554,1
+CUST_972,38,Male,Married,Masters,Employed,39098,207,29525,36,20.75,Debt Consolidation,10556.46,9,2,0.27,90.09,0,0,17,1,5,486,1
+CUST_973,65,Male,Divorced,Bachelors,Employed,59806,49,34050,12,10.99,Debt Consolidation,19735.98,9,1,0.33,89.28,0,2,25,3,2,742,1
+CUST_974,38,Female,Single,Bachelors,Self-Employed,33572,201,17495,12,6.64,Business,18464.6,10,2,0.55,97.56,3,1,9,1,6,433,1
+CUST_975,64,Male,Divorced,High School,Employed,46928,15,6317,12,9.59,Business,22994.72,3,1,0.49,81.22,0,0,19,3,0,340,1
+CUST_976,29,Female,Divorced,Masters,Unemployed,60319,65,22073,24,7.69,Education,6031.9,7,5,0.1,96.36,1,1,11,3,1,735,1
+CUST_977,50,Male,Widowed,High School,Employed,54857,214,6508,60,8.14,Car,19199.95,1,4,0.35,84.58,2,1,14,1,2,372,1
+CUST_978,51,Female,Divorced,Masters,Unemployed,28332,43,10888,36,22.67,Car,7649.64,2,1,0.27,96.06,5,1,30,3,2,759,1
+CUST_979,51,Male,Widowed,PhD,Unemployed,47673,148,25618,12,5.49,Other,34801.29,1,0,0.73,75.08,5,1,17,0,0,492,1
+CUST_980,27,Female,Married,Masters,Self-Employed,86338,124,14808,24,24.28,Business,44895.76,3,3,0.52,97.01,3,1,18,0,0,433,1
+CUST_981,54,Female,Divorced,High School,Unemployed,39549,138,16186,36,5.22,Car,27288.81,8,1,0.69,99.9,0,2,6,0,1,739,1
+CUST_982,63,Female,Married,Bachelors,Retired,30317,191,15068,60,21.91,Car,12733.14,10,4,0.42,82.39,5,2,14,3,2,453,1
+CUST_983,62,Male,Widowed,Masters,Unemployed,47694,142,39474,36,9.28,Education,31001.1,5,4,0.65,71.94,5,1,11,3,6,532,1
+CUST_984,32,Female,Single,Bachelors,Self-Employed,51142,21,23167,48,13.38,Business,9205.56,5,0,0.18,90.67,4,2,9,3,3,329,1
+CUST_985,31,Female,Single,High School,Employed,48037,138,17751,24,20.07,Car,20655.91,7,0,0.43,76.65,5,0,3,2,3,645,0
+CUST_986,64,Female,Divorced,Masters,Unemployed,48897,85,9592,36,15.5,Education,12224.25,5,2,0.25,89.13,3,2,12,3,2,798,1
+CUST_987,57,Male,Divorced,PhD,Employed,35579,106,16419,36,18.04,Car,30242.15,3,0,0.85,74.16,5,2,28,0,1,535,1
+CUST_988,53,Female,Single,Masters,Retired,65437,56,29931,12,23.56,Business,28792.28,8,1,0.44,74.35,1,1,21,2,5,513,1
+CUST_989,31,Female,Divorced,PhD,Self-Employed,68003,156,3647,48,14.37,Home Improvement,51002.25,1,0,0.75,89.93,4,0,26,3,5,395,1
+CUST_990,39,Female,Widowed,Bachelors,Self-Employed,32588,101,13660,36,14.75,Business,19552.8,8,1,0.6,93.41,2,2,17,0,2,732,1
+CUST_991,36,Male,Widowed,Bachelors,Employed,72200,226,7919,36,21.33,Home Improvement,20216.0,1,1,0.28,83.35,0,0,4,0,5,476,1
+CUST_992,63,Male,Married,Masters,Employed,79679,186,15555,60,14.74,Debt Consolidation,29481.23,5,5,0.37,98.43,1,2,18,3,4,657,1
+CUST_993,30,Male,Widowed,PhD,Retired,66507,234,22950,36,11.74,Other,45889.83,3,5,0.69,98.61,2,1,0,0,5,662,1
+CUST_994,65,Male,Divorced,Bachelors,Employed,69922,38,18886,12,24.27,Other,25171.92,8,4,0.36,86.51,5,0,0,2,6,498,1
+CUST_995,23,Male,Married,Bachelors,Employed,42046,105,17784,48,7.54,Business,4625.06,2,5,0.11,77.78,4,2,20,2,5,748,1
+CUST_996,65,Male,Single,PhD,Self-Employed,39768,45,7075,36,13.41,Home Improvement,10737.36,4,5,0.27,71.55,5,2,25,0,3,616,1
+CUST_997,59,Male,Married,High School,Self-Employed,55766,45,9343,60,20.17,Car,20633.42,8,3,0.37,83.3,3,0,8,0,2,827,0
+CUST_998,56,Male,Divorced,Bachelors,Unemployed,48758,222,18977,12,19.86,Debt Consolidation,34618.18,9,1,0.71,77.71,4,2,1,3,5,831,1
+CUST_999,38,Male,Single,Masters,Employed,42573,176,13498,12,14.34,Other,19583.58,3,2,0.46,97.78,3,2,13,1,1,841,1
+CUST_1000,35,Female,Single,PhD,Unemployed,10004,195,5286,24,11.13,Debt Consolidation,3801.52,1,1,0.38,80.45,3,1,5,1,5,321,1
